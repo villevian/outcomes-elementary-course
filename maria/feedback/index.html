@@ -1,0 +1,64 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lesson feedback</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7fb;color:#1d2433;font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:28px 18px 60px}
+header{background:linear-gradient(135deg,#eef4ff,#fdf3ff);border:1px solid #e3e8f4;border-radius:22px;padding:26px 24px}
+.kick{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#5b6b8c;font-weight:600}
+h1{font-size:28px;line-height:1.2;margin:6px 0 8px}h2{font-size:20px;margin:0 0 12px}h3{font-size:16px;margin:18px 0 6px}
+.lead{font-size:17px;color:#344055;margin:0}
+.card{background:#fff;border:1px solid #e6e9f1;border-radius:18px;padding:22px;margin-top:16px;box-shadow:0 1px 2px rgba(20,30,60,.04)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:700px){.grid{grid-template-columns:1fr}h1{font-size:24px}}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;background:#eef2fb;color:#3b4d78}
+.muted{color:#6a7590;font-size:14px}
+/* level scale */
+.scale{position:relative;margin:34px 6px 8px;height:14px;border-radius:99px;background:linear-gradient(90deg,#ffe3d6,#fff1c7 35%,#dff3e4 70%,#d9ecff)}
+.scale .fill{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:linear-gradient(90deg,#ff9a6b,#f5c04a,#4cbf7a);opacity:.9;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.ticks{display:flex;justify-content:space-between;margin:8px 0 0;font-size:12px;color:#6a7590;font-weight:600}
+.pin{position:absolute;top:-30px;transform:translateX(-50%);font-size:12px;font-weight:700;white-space:nowrap;transition:left 1.2s cubic-bezier(.2,.8,.2,1)}
+.pin.now{color:#1d2433}.pin.now:after{content:"";display:block;width:3px;height:22px;background:#1d2433;margin:2px auto 0;border-radius:2px}
+.pin.goal{color:#7a3fd1}.pin.goal:after{content:"";display:block;width:0;height:22px;border-left:3px dashed #7a3fd1;margin:2px auto 0}
+.dot{position:absolute;top:50%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#fff;border:2px solid #9aa4bb}
+.path{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px;color:#4a5570;margin:4px 0 14px}.path b{color:#1d2433}.path i{font-style:normal;color:#9aa4bb}
+.sk{display:grid;grid-template-columns:150px 1fr 48px;align-items:center;gap:10px;margin:9px 0;font-size:14px}
+.bar{height:9px;border-radius:99px;background:#eef1f7;overflow:hidden}.bar i{display:block;height:100%;border-radius:99px;transition:width 1.2s}
+/* speed */
+.big{font-size:44px;font-weight:800;line-height:1}.big small{font-size:15px;font-weight:600;color:#6a7590;margin-left:4px}
+.zone{position:relative;height:12px;border-radius:99px;margin:16px 0 6px;background:linear-gradient(90deg,#ffe3d6 0 33.3%,#fff1c7 33.3% 55.5%,#dff3e4 55.5% 77.7%,#d9ecff 77.7%)}.zone b.raw{background:none;border-left:3px dashed #1d2433;width:0}
+.zone b{position:absolute;top:-6px;width:4px;height:24px;background:#1d2433;border-radius:2px;transform:translateX(-50%);transition:left 1.2s}
+.zl{position:relative;height:16px;font-size:11px;color:#6a7590}.zl span{position:absolute;transform:translateX(-50%);white-space:nowrap}.leg{font-size:12px;color:#6a7590;margin-top:6px}
+.focus{border:2px solid #ffd7a8;background:#fffaf3}.focus .fi{display:flex;flex-direction:column;gap:2px;padding:10px 0;border-top:1px solid #f6e6d0}.focus .fi:first-of-type{border-top:0}.focus .fi span{font-size:14px;color:#4a5570}
+.hist{display:flex;align-items:flex-end;gap:30px;padding-left:12px;height:70px;margin-top:14px;border-bottom:1px solid #e6e9f1}
+.hist div{flex:0 0 34px;background:#c9d7f5;border-radius:6px 6px 0 0;position:relative}.hist div.cur{background:#4a78e0}
+.hist div span{position:absolute;top:100%;margin-top:4px;text-align:center;line-height:1.25;left:50%;transform:translateX(-50%);font-size:10px;color:#6a7590;white-space:nowrap}
+.hist div em{position:absolute;top:-17px;left:50%;transform:translateX(-50%);font-size:11px;font-style:normal;font-weight:700}
+.stat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:28px}.stat div{min-width:0;background:#f7f9fd;border-radius:12px;padding:10px 12px}
+.stat b{display:block;font-size:20px}.stat span{font-size:12px;color:#6a7590}
+ul{padding-left:20px;margin:6px 0}li{margin:4px 0}
+.ok li::marker{content:"✓  ";color:#2f9d5b;font-weight:700}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;margin-top:6px}
+th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:#6a7590;padding:8px 10px;border-bottom:1px solid #e6e9f1}
+td{padding:10px;border-bottom:1px solid #f0f2f7;vertical-align:top}
+td.bad{color:#b3261e;background:#fff5f4}td.good{color:#1e7a45;background:#f2fbf5}td.p{font-weight:600;width:24%}
+.tbl{overflow-x:auto}
+details{border:1px solid #e6e9f1;border-radius:14px;padding:4px 16px;margin:10px 0;background:#fff}
+summary{cursor:pointer;font-weight:700;padding:10px 0;list-style:none;display:flex;justify-content:space-between}summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:#4a78e0;font-size:20px;line-height:1}details[open] summary:after{content:"–"}
+.ua{color:#6a7590;font-size:13px}
+.tip{background:#f4f0ff;border-radius:12px;padding:12px 14px;margin-top:12px;font-size:15px}
+pre.pr{white-space:pre-wrap;background:#f7f9fd;border:1px solid #e6e9f1;border-radius:12px;padding:14px;font:14px/1.55 inherit;font-family:inherit;margin:10px 0}.cp{border:0;background:#4a78e0;color:#fff;font-weight:700;border-radius:10px;padding:11px 16px;min-height:44px;cursor:pointer}.cp+a{margin-left:12px;color:#4a78e0;font-weight:600}
+nav.top{display:flex;justify-content:space-between;margin:0 0 12px}nav.top a{color:#4a78e0;font-weight:700;text-decoration:none;padding:10px 4px;min-height:44px}
+footer{text-align:center;color:#8a93a8;font-size:13px;margin-top:34px}
+
+.cal{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:16px}
+.mon{background:#fff;border:1px solid #e6e9f1;border-radius:18px;padding:16px}.mon h3{margin:0 0 10px;font-size:16px}
+.dg{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;font-size:13px}
+.dg .wd{font-size:11px;color:#8a93a8;font-weight:700;padding-bottom:4px}
+.dg>span,.dg>a{display:flex;align-items:center;justify-content:center;aspect-ratio:1;border-radius:10px;color:#9aa4bb}
+.dg a{background:#4a78e0;color:#fff;font-weight:800;text-decoration:none;position:relative}.dg a:hover,.dg a:focus{background:#2f5ec4;outline:none}
+.dg>span.today{border:2px solid #c9d7f5;color:#1d2433;font-weight:700}
+.mon{position:relative}.dg a{position:static}
+.tipb{display:block;position:absolute;left:12px;right:12px;bottom:calc(100% - 6px);background:#fff;color:#1d2433;text-align:left;font-weight:500;font-size:13px;line-height:1.45;padding:12px 14px;border-radius:14px;border:1px solid #c9d7f5;opacity:0;pointer-events:none;transition:.15s;z-index:5;box-shadow:0 10px 28px rgba(40,70,140,.16)}
+.tipb b{display:block;font-size:14px;margin-bottom:4px;color:#2f5ec4}.tipb ul{margin:0;padding-left:18px}.tipb li{display:list-item}
+.dg a:hover .tipb,.dg a:focus .tipb{opacity:1}
+.list a{display:block;text-decoration:none;color:inherit}.list .card{transition:.15s}.list .card:hover{border-color:#4a78e0}
+.empty{text-align:center;color:#6a7590;padding:30px 10px}
+</style></head><body><div class="wrap"><nav class="top"><a href="../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a></nav><header><div class="kick">Lesson feedback</div><h1>Your lessons</h1><p class="lead">Choose a day in the calendar. Hover over a blue day to see what we did.</p></header><div class="card focus"><h2>🎯 Our focus now</h2><p class="muted" style="margin:-4px 0 10px">What we practise in every lesson and every homework until it becomes automatic.</p><div class="fi"><b>1. am / is / are in every sentence</b><span><i>It’s very positive. It’s very hard. The drivers are crazy.</i> Not <i>it very positive</i>. <span class="ua">без is речення не працює</span></span></div><div class="fi"><b>2. can / should / recommend + verb</b><span><i>I can train. You should go. You shouldn’t go there.</i> Not <i>I can training</i>.</span></div><div class="fi"><b>3. Present perfect for experience</b><span><i>Have you been to Miami? Yes, I have. I’ve been there twice. My day has just started.</i> <span class="ua">досвід у житті, без точного часу</span></span></div></div><div class="cal"><div class="mon"><h3>December 2026</h3><div class="dg"><div class="wd">M</div><div class="wd">T</div><div class="wd">W</div><div class="wd">T</div><div class="wd">F</div><div class="wd">S</div><div class="wd">S</div><span></span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><a href="2026-12-15.html" aria-label="Have you ever been there? Places to visit">15<span class="tipb"><b>Have you ever been there? Places to visit</b><ul><li>Present perfect, past simple, past perfect</li><li>Running a race: good or bad experience?</li><li>it hurts, ache, pain; proud of; do your best</li><li>Recommending: You should! Don’t!</li><li>Places: Jacksonville, St. Augustine, Miami</li></ul></span></a><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span><span></span><span></span><span></span></div></div></div><div class="list" style="margin-top:8px"><a href="2026-12-15.html"><div class="card"><div class="kick">15 December 2026</div><h2 style="margin:4px 0 6px">Have you ever been there? Places to visit</h2><div class="muted">Present perfect, past simple, past perfect · Running a race: good or bad experience? · it hurts, ache, pain; proud of; do your best · Recommending: You should! Don’t! · Places: Jacksonville, St. Augustine, Miami</div></div></a></div><footer>Valentyna Hordiienko · Middle Learning Architect</footer></div></body></html>
