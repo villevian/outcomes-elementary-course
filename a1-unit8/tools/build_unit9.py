@@ -57,6 +57,8 @@ def opener():
 # =====================================================================
 # 9A Have you ever been there? (p.88–89)
 # =====================================================================
+HW9A = {}
+
 def lesson_9a():
     K = {}
     D1 = [("A", "Have you been here before?"), ("B", "Yeah. Once, a few years ago."), ("A", "Well, welcome back! So what places have you been to?"),
@@ -195,6 +197,7 @@ function rpDlg(){const L=[];QA.forEach((q,i)=>{const a=document.querySelector('[
  $("my12").innerHTML=L.map(([w,t])=>"<p><b>"+w+":</b> "+t+"</p>").join("")+'<button class="say big" id="p12">▶ Listen</button>';$("my12").classList.add("show");$("p12").onclick=e=>{e.stopPropagation();playDlg(L)}}
 """ % (json.dumps(D1), json.dumps(list(pu)), json.dumps(QA))
     sections = [("1", s1), ("2", s2), ("3", s3), ("4", s4), ("5", s5), ("6", s6), ("7", s7), ("8", s8), ("9", s9), ("10", s10), ("11", s11), ("12", s12)]
+    HW9A.update(s3=s3, s4=s4, s5=s5, s6=s6, s7=s7, s8=s8, K=K)
     vocab = [("Visiting places", words3 + ["sightseeing", "go on a tour", "queue", "It's free to go in."]),
              ("Grammar: present perfect questions", ["Have you been to …?", "Have you tried …?", "Yes, I have. / No, I haven't.", "Yes, once. / Yes, a few times.", "No, never."]),
              ("Recommending", ["You should!", "Don't!"])]
@@ -202,6 +205,20 @@ function rpDlg(){const L=[];QA.forEach((q,i)=>{const a=document.querySelector('[
                 "practise listening to a local person talk with tourists in Istanbul", "find out where people have been to and things they've tried"],
                 "oa1-9a-lesson", CODE, sections, K, vocab, xjs)
 
+def hw_9a():
+    """Homework 9A = lesson exercises 3–8 (Vale, 15 Dec 2026). Same keys as the lesson, saved under oa1-9a-hw."""
+    h = HW9A
+    s4 = h["s4"].replace("Чи це правда про тебе? Обери і поясни чому. На уроці порівняємо — скільки збігів у нас з тобою.",
+                         "Чи це правда про тебе? Обери і напиши чому (because …). На наступному уроці порівняємо наші відповіді.")
+    s7 = h["s7"].replace("Дай відповіді — на уроці обговоримо усно.", "Напиши 2–3 речення на кожне питання. Можеш натиснути 🔊 і сказати відповідь уголос.")
+    K = {k: v for k, v in h["K"].items() if k[:3] in ("e3_", "e5_", "e8_")}
+    sections = [("3", h["s3"]), ("4", s4), ("5", h["s5"]), ("6", h["s6"]), ("7", s7), ("8", h["s8"])]
+    vocab = [("Visiting places", ["adventures", "carefully", "crowds", "go in", "guidebook", "history", "lie", "view", "queue"]),
+             ("Grammar: present perfect questions", ["Have you been to …?", "Have you tried …?", "Yes, I have. / No, I haven't.", "Yes, once. / Yes, a few times.", "No, never."])]
+    return page("9A", "Have you ever been there?", "Homework", ["remember the words for visiting places", "understand a conversation between tourists and a local person",
+                "ask and answer: Have you been to …? / Have you tried …?"], "oa1-9a-hw", CODE, sections, K, vocab, "")
+
 write("lessons/9-0/all/lesson.html", opener())
 write("lessons/9a/all/lesson.html", lesson_9a())
+write("lessons/9a/all/hw.html", hw_9a())
 copy_audio("9a", [("out3e_2el_sb_u09A_ex01.mp3", "9a-ex01.mp3"), ("out3e_2el_sb_u09A_ex05_06.mp3", "9a-ex05-06.mp3")])
