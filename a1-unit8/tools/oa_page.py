@@ -7,10 +7,12 @@ page(code_label, title, tag, aims, lesson_key, student_code, sections, key, voca
   key: {data-k: [accepted answers]}; prefix before the last "_" = one exercise (chkSet("e3") checks all e3_*)
 """
 import json, re, html as H
-try:
-    from dict_unit8 import DICT
-except Exception:
-    DICT = {}
+DICT = {}
+for _m in ("dict_unit8", "dict_unit9"):
+    try:
+        DICT.update(__import__(_m).DICT)
+    except Exception:
+        pass
 
 def esc(s): return H.escape(s, quote=True)
 

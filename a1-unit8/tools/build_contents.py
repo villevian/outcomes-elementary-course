@@ -16,6 +16,10 @@ UNITS = [
         {"id": "8b", "code": "8B", "title": "For and against", "aims": ["vocabulary: discussing plans", "reading: a local website discussion", "agreeing / disagreeing with plans"], "pages": ["lesson", "extra"]},
         {"id": "8c", "code": "8C", "title": "Hopes and dreams", "aims": ["vocabulary: in my life", "grammar: would like to", "speaking task: improve a place you know"], "pages": ["lesson"]},
     ]},
+    {"n": 9, "title": "Experiences", "lessons": [
+        {"id": "9-0", "code": "9", "title": "Unit opener", "aims": ["talk about experiences: good or bad?", "running races, travelling, studying away from home"], "pages": ["lesson"]},
+        {"id": "9a", "code": "9A", "title": "Have you ever been there?", "aims": ["vocabulary: visiting places", "grammar: present perfect questions (been, tried)", "recommending: You should! / Don't!"], "pages": ["lesson"]},
+    ]},
 ]
 LABEL = {"lesson": "Lesson", "hw": "Homework", "extra": "Extra"}
 
