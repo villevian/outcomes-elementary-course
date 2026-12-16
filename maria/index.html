@@ -1,32 +1,744 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Outcomes A1 — Contents</title>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<title>Maria Razladova · My English</title><meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:"Source Sans 3",system-ui,sans-serif;color:#1d1d1b;background:#fff}
-header{max-width:1180px;margin:0 auto;padding:20px 22px 0;display:flex;align-items:flex-end;gap:16px}
-header .lv{background:#ffd200;font:700 30px "Barlow Condensed","Arial Narrow",sans-serif;padding:6px 14px;line-height:1}header h1{margin:0;font:700 46px/1 "Barlow Condensed","Arial Narrow",sans-serif}
-header .who{margin-left:auto;text-align:right;font-size:14px;color:#6d6e70}header .who b{display:block;color:#1d1d1b;font-size:16px}
-.ybar{max-width:1180px;margin:10px auto 0;padding:0 22px}.ybar div{height:6px;background:#ffd200}
-.note{max-width:1180px;margin:10px auto 0;padding:0 22px;font-size:14px;color:#6d6e70}
-main{max-width:1180px;margin:0 auto;padding:6px 22px 40px}
-.unit{margin-top:22px;border:1px solid #d5d6d7}.uh{display:flex;align-items:stretch;background:#1d1d1b;color:#fff}.uh b{background:#ffd200;color:#1d1d1b;font:700 28px "Barlow Condensed","Arial Narrow",sans-serif;padding:2px 16px}
-.uh span{align-self:center;padding-left:14px;font:700 24px "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.4px;text-transform:uppercase}
-.grid{display:grid;grid-template-columns:repeat(4,1fr)}.ls{border-right:1px solid #d5d6d7;display:flex;flex-direction:column;min-height:200px}.ls:last-child{border-right:0}
-.lh{background:#fff6c7;padding:8px 12px;min-height:56px;border-bottom:1px solid #d5d6d7}.lh .n{font:700 22px "Barlow Condensed","Arial Narrow",sans-serif;margin-right:8px}.lh .t{font-weight:600;font-size:15px}
-.lb{flex:1;margin:0;padding:10px 12px 10px 28px;font-size:13.5px;line-height:1.45;color:#333}
-.lf{padding:8px 12px 12px;border-top:1px dashed #d5d6d7}.links{display:flex;gap:6px;flex-wrap:wrap}
-.links a{font-size:13px;font-weight:600;text-decoration:none;padding:3px 10px;border-radius:12px;border:1.5px solid #1d1d1b;color:#1d1d1b}.links a:hover{background:#ffd200;border-color:#ffd200}
-.links a.off{border-color:#d5d6d7;color:#b5b6b8;pointer-events:none}.st{font-size:12px;color:#6d6e70;margin-top:6px}
-footer{max-width:1180px;margin:0 auto;padding:0 22px 30px;font-size:12.5px;color:#77787b}
-@media(max-width:860px){.grid{grid-template-columns:1fr 1fr}}@media(max-width:520px){.grid{grid-template-columns:1fr}}
+:root{--acc:#f2b100;--accb:#966e00;--acc2:#fef9eb;--acc3:#fcefcc;--accd:#a97c00;
+--ink:#1b2235;--ink2:#4d566d;--mut:#737b90;--line:#e9ecf3;--bg:#f6f8fc;--pan:#fff;
+--ok:#1d7a47;--ok2:#e8f6ed;--wa:#a86500;--wa2:#fff5e3;--bl:#3558d4;--bl2:#eef2ff;--bad:#b8372b;--bad2:#fdeceb;
+--r:16px;--r2:12px;--sh:0 1px 2px rgba(27,34,53,.04),0 6px 20px rgba(27,34,53,.05)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2.5px solid var(--acc);outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:8px;top:-60px;background:#fff;padding:10px 16px;border-radius:10px;z-index:20;transition:.2s}
+.skip:focus{top:8px}
+.app{display:grid;grid-template-columns:248px minmax(0,1fr);min-height:100vh}
+aside{background:var(--pan);border-right:1px solid var(--line);padding:20px 14px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:3px;overflow-y:auto}
+.me{display:flex;align-items:center;gap:11px;padding:0 8px 16px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.av{width:42px;height:42px;border-radius:14px;background:var(--accb);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:17px;flex:none}
+.me b{display:block;font-size:15px}.me span{font-size:12.5px;color:var(--mut)}
+.nv{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink2);padding:9px 11px;border-radius:11px;font-weight:500;font-size:14.5px;min-height:44px}
+.nv:hover{background:var(--bg)}.nv[aria-current="true"]{background:var(--acc2);color:var(--accd);font-weight:600}
+.nv i{font-style:normal;width:20px;text-align:center;flex:none}
+.nvsep{height:1px;background:var(--line);margin:9px 6px}
+aside .sp{flex:1;min-height:14px}
+.tch{font-size:12.5px;color:var(--mut);padding:11px 10px;border-top:1px solid var(--line)}
+.tch b{display:block;color:var(--ink);font-weight:600;font-size:13px}
+.tbtn{margin-top:9px;width:100%;font:inherit;font-size:12.5px;color:var(--mut);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px;min-height:44px;cursor:pointer}
+.tbtn:hover{color:var(--ink);border-color:var(--acc)}
+main{padding:26px 32px 56px;max-width:1200px;width:100%}
+.top{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:20px;flex-wrap:wrap}
+.top h1{margin:0;font-size:26px;font-weight:700;letter-spacing:-.4px}.top p{margin:4px 0 0;color:var(--mut)}
+.ring{display:flex;align-items:center;gap:11px;background:var(--pan);border:1px solid var(--line);border-radius:14px;padding:9px 15px}
+.ring svg{width:46px;height:46px;flex:none}.ring b{display:block;font-size:15px}.ring span{font-size:12.5px;color:var(--mut)}
+.card{background:var(--pan);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;box-shadow:var(--sh)}
+.card h3{margin:0 0 10px;font-size:12px;letter-spacing:.5px;text-transform:uppercase;color:var(--mut);font-weight:600;display:flex;align-items:center;gap:6px}
+.big{font-size:20px;font-weight:700;line-height:1.25}.sub{color:var(--ink2);font-size:14px;margin-top:3px}
+.num{font-size:38px;font-weight:700;line-height:1;letter-spacing:-1px}
+.bar{height:8px;background:#edf0f6;border-radius:6px;overflow:hidden;margin-top:10px}
+.bar i{display:block;height:100%;border-radius:6px;background:var(--acc)}
+.stats{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:13px;margin-bottom:18px}
+a.card{text-decoration:none;display:block}a.card:hover{border-color:var(--acc3)}
+.pill{display:inline-block;font-size:12.5px;font-weight:600;border-radius:8px;padding:2px 9px}
+.p-ok{background:var(--ok2);color:var(--ok)}.p-wa{background:var(--wa2);color:var(--wa)}
+.p-no{background:#f1f3f7;color:#5f677b}.p-new{background:var(--bl2);color:var(--bl)}.p-bad{background:var(--bad2);color:var(--bad)}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;gap:6px;background:var(--accb);color:#fff;text-decoration:none;border-radius:11px;padding:10px 15px;font-weight:600;font-size:14px;border:0;cursor:pointer;min-height:44px}
+.btn:hover{filter:brightness(.95)}
+.btn.l{background:var(--pan);color:var(--ink);border:1.5px solid var(--line)}
+.btn.l:hover{border-color:var(--acc);color:var(--accd);filter:none}
+.mid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:14px;margin-bottom:26px}
+.hero .no{display:inline-block;background:var(--acc2);color:var(--accd);font-weight:700;border-radius:9px;padding:4px 10px;font-size:14px;margin-bottom:8px}
+.hero h2{margin:0 0 6px;font-size:23px;letter-spacing:-.3px}.hero p{margin:0 0 14px;color:var(--ink2)}
+.hero .bs{display:flex;flex-wrap:wrap;gap:8px}.hero .bs .btn{flex:0 0 auto;max-width:100%}
+.msg{margin-top:14px;background:#fffaf0;border:1px solid #f6dfb5;border-radius:var(--r);padding:13px 16px;color:#5b4a2a}
+.warn{margin-bottom:16px;background:var(--wa2);border:1px solid #f0d9a8;border-radius:var(--r2);padding:11px 15px;color:#6b531d;font-size:13.5px;display:none}
+.warn.on{display:block}
+.mt{display:flex;flex-direction:column}.matr{display:grid;grid-template-columns:200px 1fr;gap:10px 16px;padding:14px 0;border-top:1px solid #eceef4;align-items:start}.matr:first-child{border-top:0;padding-top:2px}
+.matr .matl b{display:block;font-size:16px}.matr .matl small{color:#6a7590}.matc{display:flex;flex-wrap:wrap;gap:8px}
+.matc a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:inherit;border:1.5px solid #e1e5ee;border-radius:10px;padding:7px 12px;font-size:14.5px;background:#fff}
+.matc a:hover{border-color:var(--acc,#4a78e0)}.matc a.ok{border-color:#bfe5cf;background:#f1faf5}.matc a.todo{border-color:#f3cf9b;background:#fff8ee}.matc a.late{border-color:#f0b5b5;background:#fff3f3}
+.matc a i{font-style:normal;font-size:12px;font-weight:600}.matc a.ok i{color:#1f8a57}.matc a.todo i{color:#b86b00}.matc a.late i{color:#c03a3a}
+#mat .matr{display:grid!important;grid-template-columns:200px minmax(0,1fr)!important;justify-content:start!important}#mat .matc{justify-content:flex-start!important}
+@media(max-width:640px){#mat .matr{grid-template-columns:1fr!important}}
+#stats>.card:not(#assignments){display:none}#skills{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))!important}#stats{grid-template-columns:1fr!important}
+.hwr{display:flex;align-items:center;gap:12px;padding:12px 14px;margin-top:8px;border:1.5px solid #e6e9f1;border-radius:12px;text-decoration:none;color:inherit;background:#fff;transition:border-color .15s}.hwr:hover{border-color:var(--acc,#4a78e0)}.hwr .hwt{display:flex;flex-direction:column;gap:2px}.hwr small{color:#6a7590}.hwr .go{flex:none;margin-left:auto;font-weight:700;color:var(--acc,#4a78e0);white-space:nowrap}.hwr.dn{opacity:.7}.hwr.dn .go{color:#9aa4bb}
+.hwall{margin-top:10px}.hwall summary{font-size:13px;color:#6a7590;cursor:pointer;width:max-content}.hwx{border:0;background:none;color:#b04a4a;font-size:12px;cursor:pointer;padding:2px 4px}
+.hw{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 12px;padding:12px 0;border-top:1px solid #f1f3f7}.hwt{flex:1 1 200px;min-width:0}.hwa{display:flex;align-items:center;gap:8px;flex:none;margin-left:auto}.hwa .pill{white-space:nowrap}.hwa .btn{padding:8px 16px}
+.hw:first-of-type{border-top:0}.hw a{text-decoration:none;font-weight:600}.hw small{display:block;color:var(--mut);font-weight:400}
+h2.sec{font-size:20px;margin:0 0 12px;letter-spacing:-.3px;scroll-margin-top:12px}
+.unit{background:var(--pan);border:1px solid var(--line);border-radius:var(--r);margin-bottom:12px;overflow:hidden}
+.uh{display:flex;align-items:center;gap:14px;padding:14px 18px;width:100%;background:none;border:0;font:inherit;color:inherit;text-align:left;cursor:pointer;min-height:48px}
+.uh:hover{background:var(--bg)}
+.uh .ub{width:38px;height:38px;border-radius:12px;background:var(--bl2);color:var(--bl);font-weight:700;display:flex;align-items:center;justify-content:center;flex:none}
+.uh .ut{flex:1;min-width:0}.uh .ut b{display:block;font-size:16px}.uh .ut span{font-size:13px;color:var(--mut)}
+.uh .ub2{width:140px;flex:none}.uh .chev{color:var(--mut);transition:.2s;flex:none}
+.unit.open .chev{transform:rotate(90deg)}
+.ls{display:none;border-top:1px solid var(--line)}.unit.open .ls{display:block}
+.ls .l{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 18px;border-top:1px solid #f3f5f9}
+.ls .l:first-child{border-top:0}
+.ls .l .ln{width:40px;height:40px;border-radius:50%;border:2px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:13px;color:var(--ink2)}
+.ls .l.done .ln{background:var(--ok2);border-color:var(--ok2);color:var(--ok)}
+.ls .l.cur .ln{border-color:var(--acc);color:var(--accd)}
+.ls .l b{font-weight:600}.ls .l p{margin:2px 0 6px;font-size:13.5px;color:var(--mut)}
+.ls .l .pg{display:flex;flex-wrap:wrap;gap:6px}
+.ls .l .pg a{font-size:13px;font-weight:600;text-decoration:none;border:1.5px solid var(--line);border-radius:9px;padding:5px 11px;color:var(--ink);min-height:36px;display:inline-flex;align-items:center}
+.ls .l .pg a:hover{border-color:var(--acc);color:var(--accd)}
+.ls .l.lock{opacity:.55}.ls .l.lock .ln{border-style:dashed}
+.empty{color:var(--mut);font-size:14px}
+.pl{margin-bottom:26px}.pl .wk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:6px}
+.pl .dy{border:1.5px solid var(--line);border-radius:14px;padding:10px 12px;background:var(--pan)}
+.pl .dy.td{border-color:var(--acc);background:var(--acc2)}
+.pl .dy small{display:block;color:var(--mut);font-size:12.5px;font-weight:600;text-transform:uppercase;letter-spacing:.3px}
+.pl .dy b{display:block;font-size:14.5px;margin-top:2px}.pl .dy span{font-size:13px;color:var(--ink2)}
+.rt{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+.rt div{flex:1;min-width:150px;border-radius:11px;padding:9px 11px;background:#f1f3f7;font-size:13px;color:var(--ink2)}
+.rt div b{display:block;color:var(--ink);font-size:14px}.rt div.now{background:var(--bl2);color:var(--bl)}.rt div.now b{color:var(--bl)}
+.lhs{margin-top:10px;border-top:1px solid #eef0f5;padding-top:6px}.lh{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;color:var(--ink2);padding:3px 0}.lh small{color:var(--mut)}
+.pl .row3{display:grid;grid-template-columns:1.4fr 1fr;gap:14px}
+.pg4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-bottom:14px}
+.pg2{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px;margin-bottom:14px}
+.sk .lab{font-size:12.5px;color:var(--ink2);font-weight:600}
+.sk .v{font-size:27px;font-weight:700;letter-spacing:-.8px;margin:5px 0 2px}
+.sk .v small{font-size:13px;color:var(--mut);font-weight:600}
+.src{font-size:11.5px;color:var(--mut);margin-top:7px}
+.matr{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13.5px;margin-top:11px}
+.mr .n{color:var(--ink2)}.mr .vv{font-weight:600}
+.bd{display:flex;gap:4px}.bd span{width:13px;height:13px;border-radius:50%;background:#e7eaf2}.bd span.on{background:var(--acc)}
+.br{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid #f1f3f7}
+.br:first-of-type{border-top:0}.br .t1{font-size:13.5px;font-weight:600}.br .t2{font-size:12px;color:var(--mut);margin-top:2px}
+.q{background:var(--acc2);border-radius:var(--r2);padding:11px 14px;font-size:13px;margin-top:12px;color:var(--ink)}
+.tb{display:none;align-items:center;gap:12px;flex-wrap:wrap;background:var(--ink);color:#fff;border-radius:var(--r2);padding:11px 16px;margin-bottom:18px;font-size:13.5px}
+.tb.on{display:flex}.tb .sp2{flex:1}
+.tb button{background:rgba(255,255,255,.17);color:#fff;border:0;min-height:40px;padding:8px 14px;border-radius:9px;font:inherit;font-size:13px;cursor:pointer}
+.tb button:hover{background:rgba(255,255,255,.3)}.tb button:disabled{opacity:.5;cursor:default}
+table.g{width:100%;border-collapse:collapse;font-size:13px}
+table.g th{text-align:left;font-size:10.5px;text-transform:uppercase;letter-spacing:.4px;color:var(--mut);font-weight:600;padding-bottom:8px}
+table.g td{padding:5px 5px 5px 0;border-top:1px solid #f1f3f7;vertical-align:middle}
+input,select,textarea{font:inherit;font-size:13px;color:var(--ink);background:var(--pan);border:1.5px solid var(--line);border-radius:9px;padding:7px 9px;min-height:40px;width:100%}
+input:focus,select:focus{border-color:var(--acc)}input.bad{border-color:var(--bad);background:var(--bad2)}
+.del{background:none;border:0;color:var(--mut);font-size:19px;line-height:1;padding:7px 9px;border-radius:8px;cursor:pointer;min-height:40px;min-width:40px}
+.del:hover{color:var(--bad);background:var(--bad2)}
+.err{color:var(--bad);font-size:12.5px;margin-top:7px;display:none}.err.on{display:block}
+.note{font-size:12px;color:var(--mut);line-height:1.7;margin-top:11px}.note b{color:var(--ink2);font-weight:600}
+.ov{position:fixed;inset:0;background:rgba(27,34,53,.5);display:none;align-items:center;justify-content:center;padding:20px;z-index:60}
+.ov.on{display:flex}
+.modal{background:#fff;border-radius:20px;padding:26px 24px;max-width:380px;width:100%}
+.modal h3{margin:0 0 5px;font-size:17px;text-transform:none;letter-spacing:0;color:var(--ink)}
+.modal p{margin:0 0 15px;font-size:13px;color:var(--mut)}
+.modal .bs2{display:flex;gap:8px;margin-top:14px}.modal .bs2 .btn{flex:1;justify-content:center}
+footer{color:var(--mut);font-size:12.5px;margin-top:30px}
+@media(max-width:1060px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.mid,.pg2,.pl .row3{grid-template-columns:minmax(0,1fr)}.hero .btn{white-space:normal;text-align:left}.pg4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){
+ .app{grid-template-columns:minmax(0,1fr)}
+ aside{position:sticky;top:0;z-index:5;height:auto;flex-direction:row;flex-wrap:nowrap;overflow-x:auto;padding:8px 12px;gap:2px;border-right:0;border-bottom:1px solid var(--line)}
+ .nv{white-space:nowrap;padding:8px 10px}.ring{display:none}
+ .me{border:0;padding:0 8px 0 0;margin:0}aside .sp,.tch,.nvsep{display:none}
+ main{padding:18px 15px 44px}.pl .wk{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .uh .ub2{display:none}.ls .l{grid-template-columns:40px minmax(0,1fr)}.ls .l>.st{grid-column:2}
+ .pg4,.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{padding:14px 14px}.num{font-size:32px}
+ .hero .bs{display:grid;grid-template-columns:1fr 1fr}.hero .btn{justify-content:center;text-align:center}
+ h2.sec{scroll-margin-top:70px}
+ .tfoot{display:block!important}
+}
+.tfoot{display:none;text-align:center;margin-top:18px}.tfoot button{background:none;border:0;color:var(--mut);font:inherit;font-size:12.5px;text-decoration:underline;min-height:44px;cursor:pointer}
+</style>
+<style id="glass">
+/* ===== Liquid Glass · crisp lines — spec: drafts/DESIGN-glass.md =====
+   Two materials (as in Apple's Liquid Glass): GLASS for navigation & controls that float above content,
+   FROST (almost opaque) for content cards so text always reads. Edges: 1px hairline + brighter top edge.
+   Radii are concentric: inner = outer − padding. Spacing on an 8px grid. */
+:root{--ink:#11132a;--ink2:#454a66;--mut:#6c7190;--lil:#6d5ce8;--lil2:#efecff;
+ --hair:rgba(17,19,42,.08);--hair2:rgba(17,19,42,.05);
+ --frost:rgba(255,255,255,.86);--glass:rgba(255,255,255,.46);
+ --edge:linear-gradient(180deg,rgba(255,255,255,.98),rgba(255,255,255,.35) 38%,rgba(17,19,42,.10));
+ --r:24px;--r2:16px;--r3:12px;--pad:20px;
+ --sh:0 1px 1px rgba(17,19,42,.04),0 6px 20px -6px rgba(17,19,42,.08);
+ --sh2:0 1px 1px rgba(17,19,42,.05),0 18px 40px -16px rgba(60,50,150,.22)}
+body{background:#f4f4f9;font-feature-settings:"cv11","ss01"}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+ background:radial-gradient(60% 50% at 90% 0%,#e9e5ff 0,transparent 65%),radial-gradient(50% 45% at 0% 100%,var(--acc2) 0,transparent 65%),linear-gradient(180deg,#fafafd,#f3f3f9)}
+.num,.sk .v,.big,.fb b,table.g{font-variant-numeric:tabular-nums}
+/* FROST: content cards */
+.card,.unit,.pl .dy,.rt div{background:var(--frost)!important;border:1px solid var(--hair)!important;box-shadow:var(--sh),inset 0 1px 0 rgba(255,255,255,.9);
+ -webkit-backdrop-filter:blur(24px) saturate(1.3);backdrop-filter:blur(24px) saturate(1.3)}
+.card{border-radius:var(--r);padding:var(--pad) calc(var(--pad) + 2px)}
+.card h3{color:var(--lil);font-size:11px;letter-spacing:1px;margin-bottom:12px}
+/* GLASS: navigation, hero frame, floating badges, controls — gradient edge brightest at the top */
+aside,.gf .frame,.fb,.tb,.warn{border:1px solid transparent!important;
+ background:linear-gradient(var(--glass),var(--glass)) padding-box,var(--edge) border-box!important;
+ -webkit-backdrop-filter:blur(30px) saturate(1.8);backdrop-filter:blur(30px) saturate(1.8);box-shadow:var(--sh2),inset 0 1px 0 rgba(255,255,255,.8)}
+.app{grid-template-columns:264px minmax(0,1fr)}
+aside{border-radius:28px;margin:16px 0 16px 16px;height:calc(100vh - 32px);top:16px;padding:12px}
+.me{padding:8px 8px 16px;border-bottom:1px solid var(--hair2)}.nvsep{background:var(--hair2)}
+.av{border-radius:var(--r2);background:var(--ink)}
+.nv{border-radius:16px;color:var(--ink2);min-height:44px;padding:8px 12px}        /* 28 − 12 = 16: concentric with the sidebar */
+.nv:hover{background:rgba(255,255,255,.55)}
+.nv[aria-current="true"]{background:#fff;color:var(--ink);font-weight:600;box-shadow:0 0 0 1px var(--hair),0 2px 6px rgba(17,19,42,.06)}
+.nv[aria-current="true"]:after{content:"";width:6px;height:6px;border-radius:50%;background:var(--lil);margin-left:auto}
+.tch{background:rgba(255,255,255,.7)!important;border:1px solid var(--hair)!important;border-radius:16px;margin:8px 0 0;box-shadow:none}
+.tbtn{background:#fff;border:1px solid var(--hair);border-radius:999px}
+main{padding:24px 32px 56px}.top{display:none}
+/* controls: capsules, crisp 1px edges */
+.btn{border-radius:999px;background:var(--ink);color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.15) inset,0 6px 14px -6px rgba(17,19,42,.45);padding:10px 18px;min-height:44px}
+.btn:after{content:"↗";font-weight:500;opacity:.75}
+.btn.l{background:rgba(255,255,255,.9);color:var(--ink);border:1px solid var(--hair);box-shadow:0 1px 2px rgba(17,19,42,.05)}
+.btn.l:after{content:none}.btn.l:hover{background:#fff;border-color:rgba(17,19,42,.16);color:var(--ink)}
+:focus-visible{outline:2px solid var(--lil);outline-offset:2px}
+.pill{border-radius:999px;padding:2px 10px;box-shadow:inset 0 0 0 1px rgba(17,19,42,.04)}
+.bar{background:rgba(17,19,42,.06);height:6px;border-radius:999px}.bar i{background:var(--lil);border-radius:999px}
+h2.sec{font-size:22px;letter-spacing:-.4px;margin:40px 0 16px;padding-bottom:12px;border-bottom:1px solid var(--hair)}
+h2.sec[data-e]:before{content:attr(data-e);display:block;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--lil);font-weight:600;margin-bottom:4px}
+.stats,.pg4,.pg2,.mid{gap:16px}.stats{margin-bottom:16px}
+.mid{grid-template-columns:minmax(0,1fr)}.mid>div:first-child{display:none}
+.stats{grid-template-columns:repeat(3,minmax(0,1fr))!important}.stats>.card:first-child{display:none}
+.hw{border-top:1px solid var(--hair2)}
+.uh .ub,.ls .l .ln{background:#fff;color:var(--lil);box-shadow:0 0 0 1px var(--hair)}
+.ls{border-top:1px solid var(--hair2)}.ls .l{border-top:1px solid var(--hair2)}
+.ls .l .pg a{background:#fff;border-radius:999px;border:1px solid var(--hair)}
+.pl .dy{border-radius:var(--r2)}.pl .dy.td{background:#fff!important;box-shadow:0 0 0 2px var(--lil)}
+.rt div{border-radius:var(--r2)}.rt div.now{background:#fff!important;box-shadow:0 0 0 2px var(--lil2)}.rt div.now,.rt div.now b{color:var(--ink)}
+.q{background:var(--lil2);color:var(--ink);border-radius:var(--r3)}
+.bd span{background:rgba(17,19,42,.08)}.bd span.on{background:var(--lil)}
+#speakCard polyline{stroke:var(--lil)!important}#speakCard circle{stroke:var(--lil)!important}#speakCard circle:last-of-type{fill:var(--lil)!important}
+.warn{border-radius:999px;color:var(--ink2);text-align:center}
+.tb{background:linear-gradient(rgba(17,19,42,.86),rgba(17,19,42,.86)) padding-box,var(--edge) border-box!important;border-radius:var(--r2)}
+.modal{background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(30px);backdrop-filter:blur(30px);border:1px solid var(--hair);border-radius:28px}
+input,select{background:#fff;border:1px solid var(--hair);border-radius:var(--r3)}
+/* hero: next step first (actionable), then plan for the week */
+.gh{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center;margin-bottom:16px;padding:32px;border-radius:32px;
+ background:var(--frost);border:1px solid var(--hair);box-shadow:var(--sh),inset 0 1px 0 #fff;-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px)}
+.gh .eb{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--lil);font-weight:600}
+.gh h1{margin:8px 0 4px;font-size:44px;line-height:1.05;letter-spacing:-1.6px;color:var(--ink)}
+.gh h2{margin:0 0 8px;font-size:22px;letter-spacing:-.5px;color:var(--lil);font-weight:600}
+.gh p{margin:0 0 20px;color:var(--ink2);max-width:460px}
+.gh .ns{display:flex;align-items:center;gap:12px;padding:12px 12px 12px 16px;border-radius:20px;background:#fff;border:1px solid var(--hair);margin-bottom:16px;max-width:520px}
+.gh .ns small{display:block;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--mut);font-weight:600}
+.gh .ns b{display:block;font-weight:600;line-height:1.3}.gh .ns .btn{margin-left:auto;flex:none}
+.gh .bs{display:flex;flex-wrap:wrap;gap:8px}
+.wk7{display:flex;gap:6px;margin-top:20px;padding-top:16px;border-top:1px solid var(--hair2);flex-wrap:wrap;align-items:center}
+.wk7 span{width:40px;text-align:center;padding:6px 0;border-radius:var(--r3);font-size:12px;color:var(--mut);border:1px solid transparent}
+.wk7 span b{display:block;font-size:14px;color:var(--ink2)}
+.wk7 span.on{border-color:var(--hair);background:#fff}.wk7 span.on b{color:var(--ink)}
+.wk7 span.td{border-color:var(--lil);box-shadow:0 0 0 1px var(--lil)}
+.wk7 em{font-style:normal;font-size:13px;color:var(--mut);margin-left:8px}
+.gh .note{margin-top:16px;background:var(--lil2);border-radius:var(--r2);padding:12px 16px;font-size:13.5px;color:var(--ink)}
+.gf{position:relative;display:flex;align-items:center;justify-content:center;padding:16px}
+.gf .frame{position:relative;width:100%;max-width:420px;border-radius:32px;padding:16px;overflow:hidden}
+.gf .frame:before{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;   /* specular sheen */
+ background:linear-gradient(115deg,rgba(255,255,255,.55) 0,rgba(255,255,255,0) 32%,rgba(255,255,255,0) 70%,rgba(255,255,255,.25))}
+.gf svg{width:100%;height:auto;display:block;border-radius:16px}                  /* 32 − 16 = 16 */
+.fb{position:absolute;border-radius:20px;padding:10px 14px;font-size:11.5px;color:var(--mut)}
+.fb b{display:block;font-size:24px;color:var(--ink);letter-spacing:-.6px;line-height:1.1}
+.fb.t{top:0;right:0;text-align:center}.fb.b{bottom:0;right:24px;min-width:150px}.fb.b b{font-size:18px}
+.fb svg{width:120px;height:28px;margin-top:4px}
+@media(max-width:1060px){.gh{grid-template-columns:1fr}}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}aside{margin:8px;height:auto;top:8px;border-radius:22px;padding:6px}
+ .app{grid-template-columns:minmax(0,1fr)}main{padding:12px 16px 44px}.gh{padding:20px 16px;border-radius:24px;gap:16px}.gh h1{font-size:34px}.gh h2{font-size:19px}
+ .gh .ns{flex-wrap:wrap}.gh .ns .btn{margin-left:0;width:100%;justify-content:center}.wk7 span{width:36px}}
+@media(prefers-reduced-transparency:reduce){.card,.unit,aside,.gh,.gf .frame,.fb,.tch,.rt div,.pl .dy,.warn{background:#fff!important;-webkit-backdrop-filter:none;backdrop-filter:none}}
+@media(prefers-contrast:more){:root{--hair:rgba(17,19,42,.35);--hair2:rgba(17,19,42,.2)}}
 </style></head><body>
-<header><div class="lv">A1</div><h1>Outcomes — Contents</h1><div class="who">Student<b>Maria Razladova</b></div></header>
-<div class="ybar"><div></div></div>
-<div class="note">Each lesson: <b>Lesson</b> (coursebook page, interactive, one task per screen) · <b>Homework</b> · <b>Extra</b>. Grey buttons = not open yet. · <a href="feedback/index.html" style="color:#1f5fae;font-weight:600">📝 My lesson feedback</a></div>
-<main><div class="unit"><div class="uh"><b>8</b><span>Plans</span></div><div class="grid"><div class="ls" data-l="8-0"><div class="lh"><span class="n">8</span><span class="t">Unit opener</span></div><ul class="lb"><li>discuss plans</li><li>free time and things to do this week</li></ul><div class="lf"><div class="links"><a href="lessons/8-0/all/lesson.html">Lesson</a><a href="lessons/8-0/all/hw.html" class="off">Homework</a><a href="lessons/8-0/all/extra.html" class="off">Extra</a></div><div class="st" id="st_8-0"></div></div></div><div class="ls" data-l="8a"><div class="lh"><span class="n">8A</span><span class="t">What are your plans?</span></div><ul class="lb"><li>vocabulary: plans for the week</li><li>grammar: going to</li><li>making suggestions: How about …?</li></ul><div class="lf"><div class="links"><a href="lessons/8a/all/lesson.html">Lesson</a><a href="lessons/8a/all/hw.html" class="off">Homework</a><a href="lessons/8a/all/extra.html">Extra</a></div><div class="st" id="st_8a"></div></div></div><div class="ls" data-l="8b"><div class="lh"><span class="n">8B</span><span class="t">For and against</span></div><ul class="lb"><li>vocabulary: discussing plans</li><li>reading: a local website discussion</li><li>agreeing / disagreeing with plans</li></ul><div class="lf"><div class="links"><a href="lessons/8b/all/lesson.html">Lesson</a><a href="lessons/8b/all/hw.html" class="off">Homework</a><a href="lessons/8b/all/extra.html">Extra</a></div><div class="st" id="st_8b"></div></div></div><div class="ls" data-l="8c"><div class="lh"><span class="n">8C</span><span class="t">Hopes and dreams</span></div><ul class="lb"><li>vocabulary: in my life</li><li>grammar: would like to</li><li>speaking task: improve a place you know</li></ul><div class="lf"><div class="links"><a href="lessons/8c/all/lesson.html">Lesson</a><a href="lessons/8c/all/hw.html" class="off">Homework</a><a href="lessons/8c/all/extra.html" class="off">Extra</a></div><div class="st" id="st_8c"></div></div></div></div></div><div class="unit"><div class="uh"><b>9</b><span>Experiences</span></div><div class="grid"><div class="ls" data-l="9-0"><div class="lh"><span class="n">9</span><span class="t">Unit opener</span></div><ul class="lb"><li>talk about experiences: good or bad?</li><li>running races, travelling, studying away from home</li></ul><div class="lf"><div class="links"><a href="lessons/9-0/all/lesson.html">Lesson</a><a href="lessons/9-0/all/hw.html" class="off">Homework</a><a href="lessons/9-0/all/extra.html" class="off">Extra</a></div><div class="st" id="st_9-0"></div></div></div><div class="ls" data-l="9a"><div class="lh"><span class="n">9A</span><span class="t">Have you ever been there?</span></div><ul class="lb"><li>vocabulary: visiting places</li><li>grammar: present perfect questions (been, tried)</li><li>recommending: You should! / Don't!</li></ul><div class="lf"><div class="links"><a href="lessons/9a/all/lesson.html">Lesson</a><a href="lessons/9a/all/hw.html">Homework</a><a href="lessons/9a/all/places.html">My places</a><a href="lessons/9a/all/extra.html" class="off">Extra</a></div><div class="st" id="st_9a"></div></div></div></div></div></main>
-<footer>Valentyna Hordiienko · Middle Learning Architect</footer>
+<a class="skip" href="#top">Skip to content</a>
+<div class="app">
+
+<aside>
+ <div class="me"><div class="av" id="av" aria-hidden="true"></div><div><b id="nm"></b><span>Student</span></div></div>
+ <nav aria-label="Sections" style="display:contents">
+  <a class="nv" aria-current="true" href="#top"><i aria-hidden="true">🏠</i>Dashboard</a>
+  <a class="nv" href="#materials"><i aria-hidden="true">📂</i>My materials</a>
+  <a class="nv" href="#progress"><i aria-hidden="true">📊</i>My progress</a>
+  <span id="xl" style="display:contents"></span>
+ </nav>
+ <div class="sp"></div>
+ <div class="tch">Your teacher<b>Valentyna Hordiienko</b>Middle Learning Architect
+  <button class="tbtn" id="bTeacher" type="button">Teacher mode</button></div>
+</aside>
+
+<main id="top" tabindex="-1">
+ <div class="tb" id="tb" role="region" aria-label="Teacher mode"><b style="font-weight:600">Teacher mode</b><span id="tinfo" aria-live="polite"></span>
+  <span class="sp2"></span><button id="bSave" type="button">Save grades</button><button id="bExit" type="button">Exit</button></div>
+
+ <div class="top"><div><h1 id="hi"></h1><p id="today"></p></div><div class="ring" id="ring"></div></div>
+
+ <section class="gh" id="gh" aria-label="Welcome"></section>
+ <div class="warn" id="offline" role="status"></div>
+ <div class="stats" id="stats"></div>
+
+ <div class="mid">
+  <div><div class="card hero" id="hero"></div><div id="msg"></div></div>
+  <div class="card" id="assignments"><h3 style="display:flex;align-items:center;gap:8px">📝 Assignments<span id="hwn" style="margin-left:auto"></span></h3><div id="hwl"><p class="empty">Loading…</p></div></div>
+ </div>
+
+ <h2 class="sec" id="materials">📂 My materials</h2>
+ <div class="card" id="mat"><p class="empty">Loading…</p></div>
+
+ <div id="plan" hidden></div>
+
+ <h2 class="sec" id="progress" data-e="Your growth">My progress</h2>
+ <div class="card" id="gradeCard" style="display:none;margin-bottom:14px"></div>
+ <div class="card" id="speechEdit" style="display:none;margin-bottom:14px"></div>
+ <div class="pg4" id="skills"></div>
+ <div class="pg2"><div class="card" id="speakCard"></div><div class="card" id="vocabCard"></div></div>
+ <div class="card" id="gramCard" style="margin-bottom:26px"></div>
+
+ <div id="oldsec" hidden>
+ <h2 class="sec" id="course" data-e="All units">My course</h2>
+ <div id="units"></div>
+ </div>
+
+ <div class="tfoot"><button type="button" id="bTeacher2">Teacher mode</button></div>
+ <footer>Valentyna Hordiienko · Middle Learning Architect</footer>
+</main>
+</div>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="ovT"><div class="modal">
+ <h3 id="ovT">Teacher access</h3><p>Enter your teacher key to grade this student's work.</p>
+ <input type="password" id="pw" placeholder="Teacher key" autocomplete="off" aria-label="Teacher key">
+ <div class="err" id="pwErr" role="alert"></div>
+ <div class="bs2"><button class="btn l" id="bCancel" type="button">Cancel</button><button class="btn" id="bOk" type="button">Unlock</button></div>
+</div></div>
+
 <script>
-const ST={"name": "Maria Razladova", "code": "2154bf08f4663ae892011b58b7691754"};const SB_URL="https://zuegojpfhgigsvyrnymt.supabase.co",SB_KEY="sb_publishable__Xn8xRhne9Hp2ckaXu6xCQ_MOe52bng";
-if(ST&&ST.code){fetch(SB_URL+"/rest/v1/rpc/get_my_progress",{method:"POST",headers:{apikey:SB_KEY,"Content-Type":"application/json"},body:JSON.stringify({p_code:ST.code})})
- .then(r=>r.json()).then(rows=>{(rows||[]).forEach(r=>{const m=/^oa1-(.+)-(lesson|hw|extra)$/.exec(r.lesson||"");if(!m)return;const el=document.getElementById("st_"+m[1]);if(el)el.textContent+=(el.textContent?" · ":"")+m[2]+(r.submitted?" ✓ sent":" — in progress")})}).catch(()=>{})}
+const D={"units": [{"u": "8", "t": "Plans", "ls": [{"n": "8.0", "t": "Unit opener: plans", "d": "Discuss plans · Free time and things to do this week", "open": true, "tr": "all", "pages": ["lesson"], "classic": false}, {"n": "8A", "t": "What are your plans?", "d": "Vocabulary: plans for the week · Grammar: going to · Making suggestions: How about …?", "open": true, "tr": "all", "pages": ["lesson", "extra"], "classic": false}, {"n": "8B", "t": "For and against", "d": "Vocabulary: discussing plans · Reading: a local website discussion · Agreeing and disagreeing with plans", "open": true, "tr": "all", "pages": ["lesson", "extra"], "classic": false}, {"n": "8C", "t": "Hopes and dreams", "d": "Vocabulary: in my life · Grammar: would like to · Speaking task: improve a place you know", "open": true, "tr": "all", "pages": ["lesson"], "classic": false}]}, {"u": "9", "t": "Experiences", "ls": [{"n": "9.0", "t": "Unit opener: experiences", "d": "Talk about experiences: good or bad? · Running races, travelling, studying away from home", "open": true, "tr": "all", "pages": ["lesson"], "classic": false}, {"n": "9A", "t": "Have you ever been there?", "d": "Vocabulary: visiting places · Grammar: present perfect questions (been, tried) · Recommending: You should! / Don't!", "open": true, "tr": "all", "pages": ["lesson", "hw", "places"], "classic": false}]}], "student": {"name": "Maria Razladova", "code": "2154bf08f4663ae892011b58b7691754"}, "links": [["feedback/index.html", "📝", "Lesson feedback"], ["https://villevian.github.io/bp-a2plus/grammar/", "📐", "Grammar"]], "plan": null, "dirs": {}, "keyre": "^oa1-([0-9a-z]+(?:-0)?)-([a-z]+)$", "nm": {"places": "Places to visit"}, "progress": {"skillsShown": [["accuracy", "Speaking · accuracy"], ["fluency", "Speaking · fluency"], ["listening", "Listening"], ["vocabulary", "Vocabulary"], ["grammar", "Grammar"]], "rubric": [["fluency", "Fluency", ["Very hesitant", "Frequent long pauses", "Keeps going with effort", "Mostly smooth", "Natural flow"]], ["accuracy", "Accuracy", ["Errors block meaning", "Frequent basic errors", "Controls simple forms", "Good control, some slips", "Consistently accurate"]], ["range", "Range of language", ["Very basic words", "Limited, repeats a lot", "Enough for familiar topics", "Varied, some idiom", "Wide and precise"]], ["pron", "Pronunciation", ["Hard to follow", "Needs effort to follow", "Clear overall", "Easy to follow", "Clear with natural stress"]]], "green": [120, 150], "tasks": [], "speech": [], "vocabStats": null}, "build": "202612161850", "demo": null};
+const SB="https://zuegojpfhgigsvyrnymt.supabase.co",SK="sb_publishable__Xn8xRhne9Hp2ckaXu6xCQ_MOe52bng";
+const ALPHA=.4, STALE=28;
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const rpc=(f,b)=>fetch(SB+"/rest/v1/rpc/"+f,{method:"POST",headers:{apikey:SK,"Content-Type":"application/json"},body:JSON.stringify(b)})
+ .then(async r=>{const t=await r.text();if(!r.ok){let m=t;try{m=JSON.parse(t).message||t}catch(e){}throw new Error(m||("HTTP "+r.status))}return t?JSON.parse(t):null});
+const NM={flip:"Before class",miltech:"Lesson A · MilTech",saas:"Lesson B · SaaS",lesson:"Lesson",hw:"Homework",words:"Video words",clean:"Clean your English",extra:"Extra practice",games:"Speaking & games",present:"Presentation kit",speak:"Speaking practice",drill:"Vocabulary drill",review:"Grammar review",urev:"Unit review",fclass:"In class (flipped)",test:"Unit test",finish:"Finish at home"};
+Object.assign(NM,D.nm||{});
+const path=(n,tr,p)=>`lessons/${(D.dirs||{})[n]||n.replace(".","-").toLowerCase()}/${tr}/${p}.html?v=${D.build}`;
+const DIRN={}; Object.keys(D.dirs||{}).forEach(n=>DIRN[D.dirs[n]]=n);
+// saved lesson key -> [lesson number, page]: Business Partner keys by default, KEYRE (cfg) for other courses
+const keyOf=k=>{ if(D.keyre){ const m=new RegExp(D.keyre).exec(String(k)); return m?[DIRN[m[1]]||m[1].replace("-",".").toUpperCase(),m[2]]:null; }
+ const m=String(k).match(/(\d+\.\d+|W\d+)/); return m?[m[1],pageOf(k)]:null; };
+const dnum=v=>(String(v).trim()!==""&&Number.isFinite(Number(v)))?Number(v):null;
+function dt(v){ if(!v) return null; const s=String(v); const d=new Date(/^\d{4}-\d{2}-\d{2}$/.test(s)?s+"T12:00":s); return isNaN(d)?null:d; }
+function daysAgo(v){ const d=dt(v); return d?Math.round((Date.now()-d.getTime())/864e5):null; }
+const fdate=(v,o)=>{const d=dt(v);return d?d.toLocaleDateString("en-GB",o||{day:"numeric",month:"short"}):"";};
+// a wall-clock time in a time zone (e.g. 14:00 Europe/Kyiv) -> the real moment, shown later in the viewer's own zone
+function tzOff(ms,tz){ try{ const p={}; new Intl.DateTimeFormat("en-US",{timeZone:tz,hourCycle:"h23",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit"}).formatToParts(new Date(ms)).forEach(x=>p[x.type]=x.value);
+ return Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute,+p.second)-ms; }catch(e){ return -new Date(ms).getTimezoneOffset()*6e4; } }
+function zoned(y,m,d,hh,mm,tz){ const g=Date.UTC(y,m,d,hh,mm); let t=g-tzOff(g,tz); t=g-tzOff(t,tz); return new Date(t); }
+const DAYN=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+function dayRange(ds,sh){ const N=sh?["Sun","Mon","Tue","Wed","Thu","Fri","Sat"]:DAYN; const a=ds.slice().sort((x,y)=>((x+6)%7)-((y+6)%7)); const run=a.every((x,i)=>!i||((x+6)%7)===((a[i-1]+6)%7)+1);
+ return a.length>2&&run?N[a[0]]+"–"+N[a[a.length-1]]:a.map(x=>N[x]).join(", "); }
+// next lesson: the cabinet date if it is still ahead, otherwise the next weekday+time from the plan (lesson counts as "now" for 60 min)
+function nextLesson(){ const c=dt(CAB.next_lesson); if(c&&c-Date.now()>-36e5) return c; const P=D.plan;
+ if(!P||!P.time||!(P.days&&P.days.length)) return null; const [hh,mm]=P.time.split(":").map(Number), tz=P.tz||Intl.DateTimeFormat().resolvedOptions().timeZone;
+ const st=P.start?dt(P.start):null; let d=new Date(Math.max(Date.now(),st?st.getTime()-864e5:0)-864e5);
+ for(let i=0;i<30;i++,d=new Date(d.getTime()+864e5)){ const p={}; new Intl.DateTimeFormat("en-US",{timeZone:tz,year:"numeric",month:"numeric",day:"numeric",weekday:"short"}).formatToParts(d).forEach(x=>p[x.type]=x.value);
+  const wd=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(p.weekday); if(!P.days.includes(wd))continue;
+  const t=zoned(+p.year,+p.month-1,+p.day,hh,mm,tz); if(t-Date.now()>-36e5&&(!st||t>=st)) return t; } return null; }
+const hm=d=>d.toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"});
+const isoToday=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");};
+
+const first=D.student.name.split(" ")[0];
+$("av").textContent=first[0]; $("nm").textContent=D.student.name;
+$("xl").innerHTML='<div class="nvsep"></div>'+D.links.map(([u,i,t])=>`<a class="nv" href="${esc(u)}"><i aria-hidden="true">${i}</i>${esc(t)}</a>`).join("");
+
+// PROG: lesson status · HWD: homework sent · CAB: cabinet · SC: raw scores from get_my_scores
+let PROG={},HWD={},SENT={},CAB={},ASG=null,LOG=[],SC=null,teacher=false,TKEY="",dirty=false;
+let MANUAL=[],AUTO=[];            // MANUAL: rows the teacher grades · AUTO: checked exercises with a skill tag (read-only)
+const CACHE="home_"+D.student.code;
+const ALL=()=>MANUAL.concat(AUTO);
+
+function loadCache(){ try{const s=localStorage.getItem(CACHE); if(s){const d=JSON.parse(s); CAB=d.CAB||{}; PROG=d.PROG||{}; HWD=d.HWD||{}; SENT=d.SENT||{}; ASG=d.ASG||null; LOG=d.LOG||[]; if(d.SC)applyScores(d.SC);}}catch(e){} }
+function saveCache(){ try{localStorage.setItem(CACHE,JSON.stringify({CAB,PROG,HWD,SENT,ASG,LOG,SC,at:Date.now()}));}catch(e){} }
+
+function autoTasks(rows){ const out=[];
+ (rows||[]).forEach(r=>{ const m=r.meta||{}, sc=r.score||{}, ln=(String(r.lesson).match(/(\d+\.\d+|W\d+)/)||[])[1]||"";
+  (m.checked||[]).forEach(p=>{ const sk=(m.skills||{})[p], v=String(sc[p]||"").match(/^(\d+)\s*\/\s*(\d+)$/);
+   if(!sk||!v||!Number(v[2]))return; const i=sk.indexOf(":");
+   out.push({id:"a:"+r.lesson+":"+p,date:String(r.at||"").slice(0,10),lesson:ln,name:(m.names||{})[p]||p,
+    skill:(i<0?sk:sk.slice(0,i)).trim(),topic:(i<0?"":sk.slice(i+1)).trim(),pct:Math.round(v[1]/v[2]*100),stage:m.stage==="review"?"review":"first",auto:true}); }); });
+ return out; }
+function applyScores(r){ if(!r)return; SC=r;
+ MANUAL=(r.tasks||[]).map(t=>Object.assign({},t)); D.progress.speech=(r.speech||[]).map(s=>Object.assign({},s)); AUTO=autoTasks(r.auto);
+ const v=r.vocab; D.progress.vocabStats=(v&&Number(v.total))?{known:Number(v.known)||0,learning:Number(v.learning)||0,total:Number(v.total),lastSeen:String(v.at||"").slice(0,10)}:null; }
+
+function greet(){ const h=new Date().getHours();
+  $("hi").textContent=(h<12?"Good morning":h<18?"Good afternoon":"Good evening")+", "+first+"! 👋";
+  $("today").textContent=new Date().toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long"}); }
+
+const OPEN=[]; D.units.forEach(u=>u.ls.forEach(l=>{ if(l.open) OPEN.push(l); }));
+const status=n=>PROG[n]||"new";
+// which page a saved row belongs to (lesson key "BP B1 1.1 … · Before class" → flip)
+const pageOf=name=>{const x=String(name).toLowerCase();return /before class|flip/.test(x)?"flip":/video words/.test(x)?"words":/clean/.test(x)?"clean":/extra/.test(x)?"extra":/speaking|in class/.test(x)?"speak":/games/.test(x)?"games":/homework|· hw/.test(x)?"hw":"lesson"};
+// Assignments = homework the teacher approved and gave (table student_assignments); the cabinet's one homework is the fallback
+function assignList(){ const lk=n=>String(n).toUpperCase();
+ const trOf=n=>{const l=OPEN.find(x=>x.n===n)||D.units.flatMap(u=>u.ls).find(x=>x.n===n);return (l&&l.tr)||"all"};
+ let rows=(ASG||[]).map(a=>({id:a.id,title:a.title,lesson:lk(a.lesson),page:a.page,due:a.due,assigned:a.assigned,url:a.url||path(a.lesson,trOf(lk(a.lesson)),a.page)}));
+ if(!rows.length&&CAB.homework){ const m=String(CAB.homework_url||"").match(/lessons\/([^/]+)\/[^/]+\/([a-z]+)\.html/i);
+  rows=[{title:CAB.homework,lesson:m?lk(m[1].replace(/-/g,".")):"",page:m?m[2]:"",due:CAB.homework_due,url:CAB.homework_url||"#"}]; }
+ return rows.map(a=>Object.assign(a,{sent:!!SENT[a.lesson+"/"+a.page]})); }
+// teacher: give / remove homework (admin_set_assignment / admin_remove_assignment)
+function asgForm(){ if(!teacher)return ""; const NMx=typeof NM!=="undefined"?NM:{};
+ const opts=OPEN.slice().reverse().flatMap(l=>(l.pages||[]).map(p=>`<option value="${l.n}|${p}">${esc(l.n)} · ${esc(NMx[p]||p)} · ${esc(l.t||"")}</option>`)).join("");
+ return `<div style="margin-top:14px;padding:14px;border:1.5px dashed #c9cfdd;border-radius:12px;display:grid;gap:8px;background:#fafbfe"><b>➕ Give homework</b><select id="aPg" style="padding:8px;border-radius:8px;border:1px solid #d0d5e2">${opts}</select><input id="aTt" placeholder="Title the student sees (optional)" style="padding:8px;border-radius:8px;border:1px solid #d0d5e2"><label style="font-size:14px">Due <input id="aDu" type="date" style="padding:6px;border-radius:8px;border:1px solid #d0d5e2"></label><div><button class="btn" onclick="asgAdd()">Assign</button> <span id="aMsg" class="sub"></span></div></div>`; }
+async function asgReload(){ ASG=await rpc("get_my_assignments",{p_code:D.student.code}); if(!Array.isArray(ASG))ASG=[]; saveCache(); render(); }
+async function asgAdd(){ const [n,p]=$("aPg").value.split("|"); const o=$("aPg").selectedOptions[0].textContent.split(" · ");
+ const t=$("aTt").value.trim()||(o[1]+" "+n+(o[2]?": "+o[2]:"")); $("aMsg").textContent="Saving…";
+ try{ await rpc("admin_set_assignment",{p_key:TKEY,p_code:D.student.code,p_id:n+"-"+p,p_lesson:n,p_page:p,p_title:t,p_url:"",p_due:$("aDu").value||null}); await asgReload(); }
+ catch(e){ $("aMsg").textContent="Not saved: "+e.message; } }
+async function asgDel(id){ if(!teacher)return; try{ await rpc("admin_remove_assignment",{p_key:TKEY,p_code:D.student.code,p_id:id}); await asgReload(); }catch(e){} }
+// lesson journal (lesson_log): done −1, bonus 0, paid +N, fix ±N
+function histHtml(){ if(!LOG.length)return ""; const nb=LOG.filter(x=>x.kind==="bonus").length;
+ const row=x=>{const d=fdate(String(x.at).slice(0,10)),t=x.kind==="done"?"✓ Lesson":x.kind==="bonus"?"🎁 Bonus lesson":x.kind==="paid"?"💳 Payment · +"+x.delta+" lessons":(x.delta>0?"+":"")+x.delta+" "+(x.note||"correction");
+  return `<div class="lh"><span>${esc(t)}${x.note&&x.kind!=="fix"&&x.kind!=="paid"?' <small>· '+esc(x.note)+'</small>':""}</span><span>${d}</span></div>`};
+ return `<div class="lhs">${LOG.slice(0,3).map(row).join("")}${nb?`<div class="lh"><small>${nb} bonus lesson${nb>1?"s":""} — free, not counted</small></div>`:""}</div>`; }
+const pill=s=>s==="done"?'<span class="pill p-ok">✓ Done</span>':s==="progress"?'<span class="pill p-wa">In progress</span>':'<span class="pill p-new">New</span>';
+function pageLinks(l){ const out=[]; l.pages.forEach(p=>{ out.push(`<a href="${path(l.n,l.tr,p)}">${NM[p]||p}</a>`);
+  if(l.classic&&p==="lesson") out.push(`<a href="${path(l.n,l.tr+"-classic",p)}">Lesson · email version</a>`); }); return out.join(""); }
+
+// ---- scoring: only "review" rows count; recent results weigh more (exponential smoothing); no automatic decay ----
+const ewma=v=>{let s=null;v.forEach(x=>{s=(s==null)?x:ALPHA*x+(1-ALPHA)*s});return s==null?null:Math.round(s);};
+const byDate=(a,b)=>a.date<b.date?-1:a.date>b.date?1:0;
+
+function gramTopics(){
+  const m={};
+  ALL().filter(t=>t.skill==="grammar"&&t.pct!=null).forEach(t=>{
+    const k=(t.topic||"Other").trim()||"Other"; (m[k]=m[k]||[]).push(t); });
+  return Object.keys(m).map(k=>{
+    const all=m[k].slice().sort(byDate), rev=all.filter(t=>t.stage==="review");
+    if(!rev.length) return {topic:k,value:null,status:"learning",last:all[all.length-1].date};
+    const last=rev[rev.length-1].date;
+    return {topic:k,value:ewma(rev.map(t=>t.pct)),status:daysAgo(last)>STALE?"stale":"ok",last,n:rev.length};
+  }).sort((a,b)=>a.last<b.last?1:-1);
+}
+function speakState(){
+  const R=D.progress.rubric;
+  const h=D.progress.speech.slice().sort(byDate).filter(s=>R.every(r=>s[r[0]]!=null));
+  if(!h.length) return {status:"none"};
+  const sc=h.map(s=>R.reduce((a,r)=>a+Number(s[r[0]]),0)/R.length/5*100);
+  const v=ewma(sc), p=h.length>1?ewma(sc.slice(0,-1)):null, cur=h[h.length-1];
+  return {status:daysAgo(cur.date)>STALE?"stale":"ok",value:v,n:h.length,delta:p==null?null:v-p,
+          last:cur.date,cur,prev:h.length>1?h[h.length-2]:null};
+}
+function vocabState(){ const v=D.progress.vocabStats;
+  if(!v||!v.total) return {status:"none"};
+  return {status:daysAgo(v.lastSeen)>STALE?"stale":"ok",value:Math.round(v.known/v.total*100),n:v.known,last:v.lastSeen}; }
+function partState(r){ // one rubric line of the speaking assessment (1–5) → %
+  const h=D.progress.speech.slice().sort(byDate).filter(s=>s[r]!=null&&s[r]!=="");
+  if(!h.length) return {status:"none"};
+  const sc=h.map(s=>Math.round(Number(s[r])/5*100)), v=ewma(sc), p=h.length>1?ewma(sc.slice(0,-1)):null, last=h[h.length-1].date;
+  return {status:daysAgo(last)>STALE?"stale":"ok",value:v,n:h.length,delta:p==null?null:v-p,last,part:true}; }
+function skillState(k){
+  if(k==="accuracy"||k==="fluency") return partState(k);
+  if(k==="speaking") return speakState();
+  if(k==="vocabulary"){ const vs=vocabState(); if(vs.status!=="none") return vs; }
+  if(k==="grammar"){ const tp=gramTopics(), sc=tp.filter(t=>t.value!=null);
+    if(!sc.length) return {status:tp.length?"learning":"none"};
+    const last=sc.map(t=>t.last).sort()[sc.length-1];
+    return {status:daysAgo(last)>STALE?"stale":"ok",value:Math.round(sc.reduce((a,t)=>a+t.value,0)/sc.length),n:sc.length,last,topics:true}; }
+  const all=ALL().filter(t=>t.skill===k&&t.pct!=null).sort(byDate);
+  const rev=all.filter(t=>t.stage==="review");
+  if(!rev.length) return {status:all.length?"learning":"none"};
+  const vals=rev.map(t=>t.pct), v=ewma(vals), p=vals.length>1?ewma(vals.slice(0,-1)):null, last=rev[rev.length-1].date;
+  return {status:daysAgo(last)>STALE?"stale":"ok",value:v,n:rev.length,delta:p==null?null:v-p,last};
+}
+
+
+// all open materials: one row per lesson, one chip per page, status from SENT + assignments
+function renderMat(){ const AL=assignList(); const ORDER=["flip","lesson","hw","extra","speak","words","clean","games","present","drill","review","test"];
+ const rows=OPEN.slice().reverse().map(l=>{ const pages=(l.pages||[]).slice().sort((a,b)=>ORDER.indexOf(a)-ORDER.indexOf(b));
+  const chips=pages.map(pg=>{ const sent=!!SENT[l.n+"/"+pg], a=AL.find(x=>x.lesson===l.n&&x.page===pg);
+   let cls="",st=""; if(sent){cls="ok";st="✓ sent";} else if(a){ const late=a.due&&daysAgo(a.due)>0; cls=late?"late":"todo"; st=a.due?(late?"was due ":"due ")+fdate(a.due,{day:"numeric",month:"short"}):"to do"; }
+   return `<a class="${cls}" href="${esc(path(l.n,l.tr||"all",pg))}">${esc(NM[pg]||pg)}${st?` <i>${st}</i>`:""}</a>`; }).join("");
+  return `<div class="matr"><div class="matl"><b>${esc(l.n)} ${esc(l.t||"")}</b><small>${esc(l.d||"")}</small></div><div class="matc">${chips}</div></div>`; }).join("");
+ $("mat").innerHTML=rows?`<div class="mt">${rows}</div>`:'<p class="empty">No materials yet.</p>'; }
+function render(){
+ greet(); try{renderMat()}catch(e){console.error(e)}
+ const cur=OPEN.find(l=>CAB.current_lesson&&String(CAB.current_lesson).startsWith(l.n))||OPEN[OPEN.length-1];
+ const done=OPEN.filter(l=>status(l.n)==="done").length, pct=OPEN.length?Math.round(done/OPEN.length*100):0;
+
+ $("ring").innerHTML=`<svg viewBox="0 0 36 36" role="img" aria-label="${pct} per cent of your open lessons are done"><circle cx="18" cy="18" r="15.5" fill="none" stroke="#edf0f6" stroke-width="4"/><circle cx="18" cy="18" r="15.5" fill="none" style="stroke:var(--acc)" stroke-width="4" stroke-linecap="round" stroke-dasharray="${pct*.974} 100" transform="rotate(-90 18 18)"/></svg><div><b>${pct}%</b><span>${done} of ${OPEN.length} lessons done</span></div>`;
+
+ const S=[];
+ const nx=nextLesson(), P=D.plan||{};
+ if(nx){ const ms=nx-new Date(), day0=new Date(); day0.setHours(0,0,0,0); const dd=Math.round((new Date(nx).setHours(0,0,0,0)-day0)/864e5);
+  const w=ms<0?"now":ms<36e5?"in "+Math.max(1,Math.round(ms/6e4))+" min":dd===0?"today":dd===1?"tomorrow":"in "+dd+" days";
+  const myTz=Intl.DateTimeFormat().resolvedOptions().timeZone, other=P.tz&&tzOff(Date.now(),P.tz)!==tzOff(Date.now(),myTz);
+  const every=P.time&&P.days&&P.days.length?`Every ${dayRange(P.days)} at ${hm(nx)}${other?" ("+P.time+" "+P.tz.split("/").pop().replace(/_/g," ")+" time)":""}`:"";
+  S.push(`<div class="card"><h3>📅 Next lesson</h3><div class="big">${nx.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"short"})} · ${hm(nx)}</div><div class="sub"><span class="pill p-new">${w}</span></div>${every?`<div class="sub" style="margin-top:6px;font-size:13px">${esc(every)}</div>`:""}${CAB.meet_url?`<div style="margin-top:10px"><a class="btn" href="${esc(CAB.meet_url)}" target="_blank" rel="noopener">Join the call</a></div>`:""}</div>`); }
+ else S.push(`<div class="card"><h3>📅 Lessons</h3><div class="big">${esc(CAB.schedule||"—")}</div><div class="sub">${CAB.schedule?"your usual time":"Your teacher will set the next date"}</div>${CAB.meet_url?`<div style="margin-top:10px"><a class="btn" href="${esc(CAB.meet_url)}" target="_blank" rel="noopener">Join the call</a></div>`:""}</div>`);
+
+ const AL=assignList(), aLeft=AL.filter(a=>!a.sent).length, nxDue=AL.filter(a=>!a.sent&&a.due).map(a=>a.due).sort()[0];
+ 
+
+ if((CAB.payment||"private")==="private"&&CAB.lessons_left!=null){ const n=CAB.lessons_left,c=n<=0?"var(--bad)":n<=2?"var(--wa)":"var(--ok)";
+  S.push(`<div class="card"><h3>🎟 Lessons left</h3><div class="num" style="color:${c}">${n}</div><div class="bar"><i style="width:${Math.max(4,Math.min(100,n*10))}%;background:${c}"></i></div><div class="sub" style="margin-top:6px">${n<=0?"Time to top up your package":n<=2?"Only a few lessons left":"in your package"}</div>${histHtml()}</div>`); }
+
+ S.push(`<div class="card"><h3>📈 Lessons done</h3><div class="num">${done}<span style="font-size:18px;color:var(--mut)"> / ${OPEN.length}</span></div><div class="bar"><i style="width:${pct}%"></i></div><div class="sub" style="margin-top:6px">of your open lessons</div></div>`);
+ { const asg=$("assignments"); $("stats").innerHTML=S.join(""); $("stats").style.setProperty("--n",S.length+2); if(asg){ asg.style.gridColumn="span 2"; asg.style.margin="0"; $("stats").appendChild(asg); } }
+
+ $("hero").innerHTML=cur?`<h3>▶ Continue learning</h3><span class="no">${cur.n.startsWith("W")?"Workshop":"Lesson "+esc(cur.n)}</span> ${pill(status(cur.n))}<h2>${esc(cur.t)}</h2><p>${esc(cur.d)}</p><div class="bs">${cur.pages.map((p,j)=>`<a class="btn ${j===0?"":"l"}" href="${path(cur.n,cur.tr,p)}">${NM[p]||p}</a>`).join("")}${cur.classic?`<a class="btn l" href="${path(cur.n,cur.tr+"-classic","lesson")}">Lesson · email version</a>`:""}</div>`:'<p class="empty">Your first lesson will appear here.</p>';
+ $("msg").innerHTML=CAB.note?`<div class="msg">💬 <b>From your teacher:</b> ${esc(CAB.note)}</div>`:"";
+
+ { const row=a=>{ const od=!a.sent&&a.due&&daysAgo(a.due)>0;
+   return `<a class="hwr${a.sent?" dn":""}" href="${esc(a.url)}"><span class="hwt"><b>${esc(a.title)}</b><small>${a.sent?"✓ Sent · review":a.due?(od?'<b style="color:var(--bad)">Was due ':'Due ')+fdate(a.due,{weekday:"short",day:"numeric",month:"short"})+(od?"</b>":""):a.assigned?"Given "+fdate(a.assigned):"from your teacher"}</small></span><span class="go">${a.sent?"↗":"Open →"}</span></a>${teacher&&a.id?`<button class="hwx" title="Remove" onclick="asgDel('${esc(a.id)}')">✕ remove</button>`:""}`; };
+  const todo=AL.filter(a=>!a.sent), done=AL.filter(a=>a.sent);
+  $("hwn").innerHTML=AL.length?`<span class="pill ${todo.length?"p-wa":"p-ok"}">${todo.length?todo.length+" to do":"all done ✓"}</span>`:"";
+  $("hwl").innerHTML=(todo.length?todo.map(row).join(""):`<p class="empty">${AL.length?"Nothing to do now. Great job!":"No assignments yet. Your teacher adds them after the lesson."}</p>`)
+   +(done.length?`<details class="hwall"><summary>all (${AL.length})</summary>${done.map(row).join("")}</details>`:""); }
+ $("hwl").insertAdjacentHTML("beforeend",asgForm());
+
+ const wasOpen=new Set([...document.querySelectorAll(".unit.open")].map(u=>u.dataset.u));
+ $("units").innerHTML=D.units.map((u,ui)=>{ const op=u.ls.filter(l=>l.open), dn=op.filter(l=>status(l.n)==="done").length, isOpen=wasOpen.size?wasOpen.has(String(ui)):(cur&&u.ls.includes(cur));
+  return `<div class="unit${isOpen?" open":""}" data-u="${ui}"><button class="uh" type="button" aria-expanded="${isOpen?"true":"false"}" aria-controls="u${ui}"><span class="ub">${esc(u.u)}</span><span class="ut"><b>${esc(u.t)}</b><span>${op.length?dn+" of "+op.length+" open lessons done":"Coming soon"}</span></span><span class="ub2"><span class="bar" style="margin:0;display:block"><i style="width:${op.length?dn/op.length*100:0}%"></i></span></span><span class="chev" aria-hidden="true">›</span></button>
+  <div class="ls" id="u${ui}">${u.ls.map(l=>{ const s=status(l.n);
+   return `<div class="l ${l.open?(s==="done"?"done":""):"lock"} ${cur&&l===cur?"cur":""}"><div class="ln" aria-hidden="true">${l.open&&s==="done"?"✓":esc(l.n.startsWith("W")?"W":l.n)}</div><div><b>${esc(l.t)}</b><p>${esc(l.d)}</p>${l.open?`<div class="pg">${pageLinks(l)}</div>`:""}</div><div class="st">${l.open?pill(s):'<span class="pill p-no">🔒 Soon</span>'}</div></div>`; }).join("")}</div></div>`; }).join("");
+ document.querySelectorAll(".uh").forEach(b=>b.addEventListener("click",()=>{
+  const u=b.parentNode, open=u.classList.toggle("open"); b.setAttribute("aria-expanded",open?"true":"false"); }));
+
+ renderPlan(); renderProgress(); renderEditors();
+}
+
+function renderPlan(){ const P=D.plan;
+ if(!P){ $("plan").innerHTML=""; const a=document.querySelector('a.nv[href="#myplan"]'); if(a)a.remove(); return; }
+ const seq=[]; D.units.forEach(u=>u.ls.forEach(l=>seq.push(l)));
+ const total=seq.length, done=seq.filter(l=>status(l.n)==="done").length;
+ let i=seq.findIndex(l=>status(l.n)!=="done"); if(i<0)i=seq.length;
+ const days=(P.days&&P.days.length)?P.days:[1,2,3,4], now=new Date();
+ let d=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+ const nx=nextLesson(); if(nx) d=new Date(nx.getFullYear(),nx.getMonth(),nx.getDate());
+ const start=P.start?dt(P.start):null; if(start&&d<start)d=new Date(start.getFullYear(),start.getMonth(),start.getDate());
+ const out=[]; let k=i, guard=0;
+ while(out.length<4&&guard++<400){ if(days.includes(d.getDay())){ out.push([new Date(d),seq[k]]); k++; } d.setDate(d.getDate()+1); }
+ const today=new Date(now.getFullYear(),now.getMonth(),now.getDate()).getTime();
+ const fd=x=>x.toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"});
+ const wk=out.map(([dd,l])=>`<div class="dy${dd.getTime()===today?" td":""}"><small>${dd.getTime()===today?"Today":fd(dd)}</small>${l?`<b>${esc(l.n.startsWith("W")?"Workshop":l.n)}</b><span>${esc(l.t)}</span>`:"<b>Review</b><span>Level test & review</span>"}</div>`).join("");
+ const goal=P.goal?dt(P.goal):null, left=goal?Math.max(0,Math.ceil((goal-now)/864e5)):null;
+ const rt=(P.route||[]).map(r=>{ const a=dt(r[1]),b=dt(r[2]),on=a&&b&&now>=a&&now<=b;
+  return `<div class="${on?"now":""}"><b>${esc(r[0])}${on?" · now":""}</b>${fdate(r[1],{month:"short",year:"numeric"})} – ${fdate(r[2],{month:"short",year:"numeric"})}</div>`; }).join("");
+ const pct=total?Math.round(done/total*100):0;
+ $("plan").innerHTML=`<h2 class="sec" id="myplan" data-e="This week">My plan</h2><div class="pl"><div class="row3">
+  <div class="card"><h3>Next lessons · ${esc(P.time&&P.days?dayRange(P.days,1)+" · "+(nx?hm(nx):P.time):(P.rhythm||""))}</h3><div class="wk">${wk}</div></div>
+  <div class="card"><h3>🎯 My goal</h3><div class="big">${esc(P.goal_text||"")}</div><div class="sub">${goal?"by "+goal.toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"}):""}${left!=null?' · <span class="pill p-new">'+left+" days left</span>":""}</div>
+  <div class="bar"><i style="width:${Math.max(2,pct)}%"></i></div><div class="sub" style="margin-top:6px">${esc(P.level||"This level")}: ${done} of ${total} lessons done</div></div></div>${rt?`<div class="rt">${rt}</div>`:""}</div>`;
+}
+
+// cards are re-drawn on every change; the teacher tables only when rows are added / removed (so typing keeps the focus)
+function renderEditors(){ renderGrade(); renderSpeechEdit(); }
+function renderProgress(){
+ $("skills").innerHTML=D.progress.skillsShown.map(([k,nm])=>{
+  const st=skillState(k); let big,note,w,src;
+  if(st.status==="none"){ big="—"; note='<div class="src">no tasks yet</div>'; w=0; src="waiting for your first tasks"; }
+  else if(st.status==="learning"){ big='<span style="font-size:17px;color:var(--ink2)">learning now</span>';
+   note='<div class="src">scored after you revisit it</div>'; w=0; src="new material — not scored yet"; }
+  else{ big=st.value+"<small>%</small>"; w=st.value;
+   note=st.delta==null?(k==="vocabulary"||st.topics?'':'<div class="src">first result</div>'):`<div style="font-size:12px;font-weight:600;color:${st.delta>=0?"var(--ok)":"var(--bad)"}">${st.delta>=0?"▲":"▼"} ${Math.abs(st.delta)} points</div>`;
+   src=st.status==="stale"?"not practised for "+daysAgo(st.last)+" days":(k==="vocabulary"?st.n+" words you know well":(k==="speaking"||st.part)?"from "+st.n+" lesson"+(st.n===1?"":"s"):st.topics?"average of "+st.n+" topic"+(st.n===1?"":"s"):"from "+st.n+" review task"+(st.n===1?"":"s")); }
+  return `<div class="card sk"><div class="lab">${esc(nm)}${st.status==="stale"?' <span class="pill p-no">needs review</span>':""}</div><div class="v">${big}</div>${note}<div class="bar"><i style="width:${w}%${st.status==="stale"?";background:var(--mut)":""}"></i></div><div class="src">● ${src}</div></div>`;
+ }).join("");
+
+ const st=speakState(), R=D.progress.rubric, G=D.progress.green;
+ const h=D.progress.speech.slice().sort(byDate).filter(s=>s.wpm!=null&&s.wpm!=="");
+ let chart="";
+ if(h.length){ const last=h[h.length-1],first0=h[0],gain=last.wpm-first0.wpm;
+  const W=400,H=112,P=22,vals=h.map(x=>Number(x.wpm));
+  const lo=Math.min(...vals,G[0])-10, hi=Math.max(...vals,G[1])+10;
+  const X=i=>P+(h.length<2?(W-2*P)/2:i*(W-2*P)/(h.length-1)), Y=v=>H-P-((v-lo)/(hi-lo))*(H-2*P);
+  const g1=Y(G[1]),g2=Y(G[0]), inG=last.wpm>=G[0]&&last.wpm<=G[1];
+  chart=`<div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap"><div style="font-size:30px;font-weight:700;letter-spacing:-1px">${last.wpm} <span style="font-size:13px;font-weight:600;color:var(--mut);letter-spacing:0">words / min</span></div>${h.length>1?`<span class="pill ${gain>=0?"p-ok":"p-bad"}">${gain>=0?"+":""}${gain} since ${esc(first0.lesson)}</span>`:""}<span class="pill ${inG?"p-ok":"p-wa"}">${inG?"natural pace":"worth adjusting"}</span></div>
+  <svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;margin-top:6px" role="img" aria-label="Your speaking pace: ${h.map(x=>x.wpm).join(", ")} words per minute">
+   <rect x="${P}" y="${g1}" width="${W-2*P}" height="${Math.max(0,g2-g1)}" fill="rgba(29,122,71,.1)" rx="4"/>
+   <text x="${W-P-2}" y="${g1-4}" font-size="9.5" fill="#1d7a47" text-anchor="end">natural range ${G[0]}–${G[1]}</text>
+   <polyline points="${h.map((x,i)=>X(i)+","+Y(x.wpm)).join(" ")}" fill="none" style="stroke:var(--acc)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+   ${h.map((x,i)=>`<circle cx="${X(i)}" cy="${Y(x.wpm)}" r="${i===h.length-1?4.5:3}" style="fill:${i===h.length-1?"var(--acc)":"#fff"};stroke:var(--acc)" stroke-width="2"/>`).join("")}
+   ${h.map((x,i)=>`<text x="${X(i)}" y="${Y(x.wpm)-9}" font-size="9.5" fill="#4d566d" text-anchor="middle">${x.wpm}</text>`).join("")}
+   ${h.map((x,i)=>`<text x="${X(i)}" y="${H-4}" font-size="9.5" fill="#737b90" text-anchor="middle">${esc(x.lesson)}</text>`).join("")}</svg>`; }
+ let bands="";
+ if(st.cur){ bands=R.map(([key,nm,lbl])=>{ const v=Number(st.cur[key]), dd=st.prev?v-Number(st.prev[key]):0;
+   return `<div class="br"><div style="min-width:0"><div class="t1">${esc(nm)}${dd>0?' <span class="pill p-ok">up</span>':""}</div><div class="t2">${esc(lbl[v-1])}</div></div><div class="bd" role="img" aria-label="${v} of 5">${[1,2,3,4,5].map(i=>`<span${i<=v?' class="on"':""}></span>`).join("")}</div></div>`; }).join("");
+  if(st.cur.comment) bands+=`<div class="q">💬 ${esc(st.cur.comment)}</div>`;
+  bands+=`<div class="src" style="margin-top:8px">● assessed by your teacher · ${fdate(st.cur.date)}</div>`; }
+ $("speakCard").innerHTML=(st.status==="none"&&!h.length)
+  ? '<h3>🗣 Speaking</h3><p class="empty">Your teacher hasn\'t assessed your speaking yet.</p>'
+  : `<h3>🗣 Speaking${st.value!=null?" · overall "+st.value+"%":""}</h3>${chart}${bands}`;
+
+ const v=D.progress.vocabStats, newW=v?Math.max(0,v.total-v.known-v.learning):0;
+ if(!D.links.some(x=>x[0]==="vocab.html")&&(!v||!v.total)){ $("vocabCard").innerHTML='<h3>📚 My vocabulary</h3><p class="empty">Your word trainer will appear here.</p>'; } else
+ $("vocabCard").innerHTML=(!v||!v.total)?'<h3>📚 My vocabulary</h3><p class="empty">Choose your words in the trainer and start learning.</p><div style="margin-top:13px"><a class="btn" href="vocab.html">Open the trainer</a></div>'
+  :`<h3>📚 My vocabulary</h3><div class="num" style="font-size:30px">${v.known}<span style="font-size:15px;color:var(--mut);font-weight:600"> of ${v.total} words</span></div>
+    <div class="bar"><i style="width:${Math.round(v.known/v.total*100)}%"></i></div>
+    <div class="matr"><span class="n">● ● ● know well</span><span class="vv">${v.known}</span></div>
+    <div class="matr"><span class="n">● ● still learning</span><span class="vv">${v.learning}</span></div>
+    <div class="matr"><span class="n">● not started</span><span class="vv">${newW}</span></div>
+    <div style="margin-top:13px"><a class="btn" href="vocab.html">Train my words</a></div>
+    <div class="src">● counted by the trainer, not by your teacher</div>`;
+
+ const tp=gramTopics();
+ $("gramCard").innerHTML='<h3>📐 Grammar by topic</h3>'+(tp.length?tp.map(t=>{
+   let right,w,col;
+   if(t.value==null){ right='<span style="color:var(--mut);font-weight:400">learning now</span>'; w=0; col="var(--mut)"; }
+   else{ right=t.value+"%"; w=t.value; col=t.status==="stale"?"var(--mut)":t.value>=75?"var(--ok)":t.value>=50?"var(--wa)":"var(--bad)"; }
+   return `<div class="matr"><span class="n">${esc(t.topic)}${t.status==="stale"?' <span class="pill p-no">needs review</span>':""}</span><span class="vv">${right}</span></div><div class="bar"><i style="width:${w}%;background:${col}"></i></div>`;
+  }).join("")+'<div class="src" style="margin-top:11px">● a new topic is scored only after you come back to it</div>'
+  :'<p class="empty">No grammar tasks yet.</p>');
+}
+
+const SK2=[["listening","Listening"],["speaking","Speaking"],["reading","Reading"],["vocabulary","Vocabulary"],["grammar","Grammar"],["writing","Writing"],["pronunciation","Pronunciation"]];
+function changed(){ dirty=true; $("bSave").disabled=false; $("tinfo").textContent="· grading "+D.student.name+" · unsaved changes"; renderProgress(); }
+function renderGrade(){
+ const c=$("gradeCard"); if(!teacher){ c.style.display="none"; return; } c.style.display="block";
+ const rows=MANUAL.slice().sort((a,b)=>a.date<b.date?1:-1).map(t=>`<tr data-id="${esc(t.id)}">
+  <td style="width:128px"><input type="date" value="${esc(t.date)}" data-f="date" aria-label="Date"></td>
+  <td style="width:62px"><input value="${esc(t.lesson)}" data-f="lesson" placeholder="1.1" aria-label="Lesson"></td>
+  <td style="min-width:150px"><input value="${esc(t.name)}" data-f="name" placeholder="Task name" aria-label="Task"></td>
+  <td style="width:124px"><select data-f="skill" aria-label="Skill">${SK2.map(([k,n])=>`<option value="${k}"${k===t.skill?" selected":""}>${n}</option>`).join("")}</select></td>
+  <td style="width:140px"><input value="${esc(t.topic||"")}" data-f="topic" placeholder="Grammar topic" aria-label="Topic"></td>
+  <td style="width:112px"><select data-f="stage" aria-label="Stage"><option value="first"${t.stage==="first"?" selected":""}>First time</option><option value="review"${t.stage==="review"?" selected":""}>Review</option></select></td>
+  <td style="width:70px"><input type="number" min="0" max="100" inputmode="numeric" value="${t.pct??""}" data-f="pct" style="text-align:center;font-weight:600" aria-label="Percent"></td>
+  <td style="width:40px"><button class="del" type="button" data-del="${esc(t.id)}" aria-label="Remove task">×</button></td></tr>`).join("");
+ const nA=AUTO.length;
+ const mk=OPEN.map(l=>`<div style="margin:4px 0"><b>${esc(l.n)}</b> ${l.pages.map(p=>`<a href="${path(l.n,l.tr,p)}&teacher" target="_blank" rel="noopener" style="margin-right:10px;white-space:nowrap">${NM[p]||p}</a>`).join("")}</div>`).join("");
+ c.innerHTML=`<h3>✅ Mark exercises · opens the student's page with their answers (only you see the marks)</h3><div style="font-size:13.5px;margin-bottom:18px">${mk||'<span class="empty">No open lessons.</span>'}</div>
+  <h3>✍️ Grading · only “Review” rows count towards the score</h3>
+  <div style="overflow-x:auto"><table class="g"><tr><th>Date</th><th>Lesson</th><th>Task</th><th>Skill</th><th>Topic</th><th>Stage</th><th>%</th><th></th></tr>${rows||'<tr><td colspan="8" class="empty">No tasks graded yet.</td></tr>'}</table></div>
+  <div class="err" id="gErr" role="alert">Percent must be a number from 0 to 100.</div>
+  <div class="note"><b>First time</b> — the student meets this material for the first time; the row is kept for your record only.<br><b>Review</b> — the student comes back to it later; these rows build the percentage.<br><b>Topic</b> matters for grammar: each topic is scored on its own.${nA?`<br><b>Automatic:</b> ${nA} checked exercise${nA===1?"":"s"} from the lesson pages also count (Before class and Lesson = first time, homework = review). They are not edited here.`:""}</div>
+  <div style="margin-top:13px"><button class="btn l" type="button" id="bAdd">+ Add task</button></div>`;
+ c.querySelectorAll("input,select").forEach(el=>el.addEventListener("input",()=>{
+  const t=MANUAL.find(x=>x.id===el.closest("tr").dataset.id); if(!t)return;
+  const f=el.dataset.f;
+  if(f==="pct"){ const raw=el.value.trim();
+   if(raw===""){ t.pct=null; } else { const n=dnum(raw); if(n==null||n<0||n>100){ el.classList.add("bad"); $("gErr").classList.add("on"); return; } t.pct=Math.round(n); }
+   el.classList.remove("bad"); $("gErr").classList.remove("on"); }
+  else if(f==="date"){ if(!/^\d{4}-\d{2}-\d{2}$/.test(el.value)){ el.classList.add("bad"); return; } el.classList.remove("bad"); t.date=el.value; }
+  else t[f]=el.value;
+  changed(); }));
+ c.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{ MANUAL=MANUAL.filter(t=>t.id!==b.dataset.del); changed(); renderGrade(); });
+ $("bAdd").onclick=()=>{ MANUAL.push({id:"t"+Date.now(),date:isoToday(),lesson:"",name:"",skill:"listening",topic:"",pct:null,stage:"first"}); changed(); renderGrade();
+  const f=c.querySelector('tr[data-id] input[data-f="name"]'); if(f)f.focus(); };
+}
+
+function renderSpeechEdit(){
+ const c=$("speechEdit"); if(!teacher){ c.style.display="none"; return; } c.style.display="block";
+ const R=D.progress.rubric;
+ const sel=(s,r)=>`<select data-f="${r[0]}" aria-label="${esc(r[1])}">${[1,2,3,4,5].map(i=>`<option value="${i}"${Number(s[r[0]])===i?" selected":""}>${i} · ${esc(r[2][i-1])}</option>`).join("")}</select>`;
+ const rows=D.progress.speech.slice().sort((a,b)=>a.date<b.date?1:-1).map(s=>`<tr data-id="${esc(s.id)}">
+  <td style="width:128px"><input type="date" value="${esc(s.date)}" data-f="date" aria-label="Date"></td>
+  <td style="width:62px"><input value="${esc(s.lesson)}" data-f="lesson" placeholder="1.1" aria-label="Lesson"></td>
+  <td style="width:76px"><input type="number" min="40" max="260" inputmode="numeric" value="${s.wpm??""}" data-f="wpm" style="text-align:center;font-weight:600" aria-label="Words per minute"></td>
+  <td style="min-width:150px">${sel(s,R[0])}</td><td style="min-width:150px">${sel(s,R[1])}</td>
+  <td style="min-width:150px">${sel(s,R[2])}</td><td style="min-width:150px">${sel(s,R[3])}</td>
+  <td style="width:40px"><button class="del" type="button" data-del="${esc(s.id)}" aria-label="Remove assessment">×</button></td></tr>
+  <tr data-id="${esc(s.id)}"><td colspan="8" style="border-top:0;padding-top:0"><input value="${esc(s.comment||"")}" data-f="comment" placeholder="Comment shown to the student" aria-label="Comment for the student"></td></tr>`).join("");
+ c.innerHTML=`<h3>🗣 Speaking assessment · one entry per speaking lesson</h3>
+  <div style="overflow-x:auto"><table class="g"><tr><th>Date</th><th>Lesson</th><th>WPM</th><th>Fluency</th><th>Accuracy</th><th>Range</th><th>Pronunciation</th><th></th></tr>${rows||'<tr><td colspan="8" class="empty">No assessments yet.</td></tr>'}</table></div>
+  <div class="err" id="sErr" role="alert">Words per minute must be a number from 40 to 260.</div>
+  <div class="note">The percentage is the average of the four bands. Words per minute is a measurement, not a grade — the student sees it as a growth line.</div>
+  <div style="margin-top:13px"><button class="btn l" type="button" id="bAddS">+ Add assessment</button></div>`;
+ c.querySelectorAll("input,select").forEach(el=>el.addEventListener("input",()=>{
+  const s=D.progress.speech.find(x=>x.id===el.closest("tr").dataset.id); if(!s)return;
+  const f=el.dataset.f;
+  if(f==="wpm"){ const raw=el.value.trim();
+   if(raw===""){ s.wpm=null; } else { const n=dnum(raw); if(n==null||n<40||n>260){ el.classList.add("bad"); $("sErr").classList.add("on"); return; } s.wpm=Math.round(n); }
+   el.classList.remove("bad"); $("sErr").classList.remove("on"); }
+  else if(f==="date"){ if(!/^\d{4}-\d{2}-\d{2}$/.test(el.value)){ el.classList.add("bad"); return; } el.classList.remove("bad"); s.date=el.value; }
+  else if(["fluency","accuracy","range","pron"].includes(f)) s[f]=Number(el.value); else s[f]=el.value;
+  changed(); }));
+ c.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{ D.progress.speech=D.progress.speech.filter(s=>s.id!==b.dataset.del); changed(); renderSpeechEdit(); });
+ $("bAddS").onclick=()=>{ D.progress.speech.push({id:"s"+Date.now(),date:isoToday(),lesson:"",wpm:null,fluency:3,accuracy:3,range:3,pron:3,comment:""}); changed(); renderSpeechEdit(); };
+}
+
+// ---- Teacher mode: the key is checked by Supabase (admin_keys), kept only in memory; grades are written by admin_set_scores ----
+function setTeacher(on){ teacher=on; if(!on){ TKEY=""; dirty=false; } $("tb").classList.toggle("on",on);
+ $("bTeacher").style.display=on?"none":"block"; $("bSave").disabled=!dirty;
+ $("tinfo").textContent="· grading "+D.student.name;
+ renderProgress(); renderEditors(); render(); if(on) $("progress").scrollIntoView(); }
+function openKey(){ if(!D.student.code)return; $("ov").classList.add("on"); $("pwErr").classList.remove("on");
+ let k=""; try{k=localStorage.getItem("bp_admin_key")||""}catch(e){}   // same site as bp-admin: reuse the key if you are logged in there
+ $("pw").value=k; $("pw").focus(); }
+$("bTeacher").onclick=openKey; $("bTeacher2").onclick=openKey;
+$("bCancel").onclick=()=>$("ov").classList.remove("on");
+$("pw").addEventListener("input",()=>$("pwErr").classList.remove("on"));
+$("pw").addEventListener("keydown",e=>{ if(e.key==="Enter")$("bOk").click(); });
+document.addEventListener("keydown",e=>{ if(e.key==="Escape")$("ov").classList.remove("on"); });
+$("bOk").onclick=async()=>{ const v=$("pw").value.trim(), err=$("pwErr");
+ if(!v){ err.textContent="Enter your teacher key first."; err.classList.add("on"); return; }
+ $("bOk").disabled=true;
+ try{ const ok=await rpc("admin_check",{p_key:v});
+  if(ok===true){ TKEY=v;try{localStorage.setItem("bp_admin_key",v)}catch(e){} $("ov").classList.remove("on");
+   try{ applyScores(await rpc("get_my_scores",{p_code:D.student.code})); saveCache(); }catch(e){}
+   setTeacher(true); }
+  else { err.textContent="Wrong key. Try again."; err.classList.add("on"); } }
+ catch(e){ err.textContent="Couldn't check the key: "+e.message+". Is the database set up (supabase_v3_scores.sql)?"; err.classList.add("on"); }
+ finally{ $("bOk").disabled=false; } };
+$("bExit").onclick=()=>{ if(dirty&&!confirm("You have unsaved grades. Exit without saving?"))return; setTeacher(false); applyScores(SC); renderProgress(); renderEditors(); };
+$("bSave").onclick=async()=>{ $("bSave").disabled=true; $("tinfo").textContent="· saving…";
+ const strip=t=>{const o=Object.assign({},t);delete o.auto;return o;};
+ try{ await rpc("admin_set_scores",{p_key:TKEY,p_code:D.student.code,p_tasks:MANUAL.map(strip),p_speech:D.progress.speech});
+  dirty=false; SC=Object.assign({},SC||{},{tasks:MANUAL.map(strip),speech:D.progress.speech.map(s=>Object.assign({},s))}); saveCache();
+  $("tinfo").textContent="· saved ✓ "+new Date().toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"}); }
+ catch(e){ $("bSave").disabled=false; $("tinfo").textContent="· not saved: "+e.message; } };
+addEventListener("beforeunload",e=>{ if(teacher&&dirty){ e.preventDefault(); e.returnValue=""; } });
+if(!D.student.code){ $("bTeacher").style.display="none"; $("bTeacher2").style.display="none"; }
+
+// ---- menu: aria-current follows clicks and scrolling ----
+const navs=[...document.querySelectorAll("aside a.nv")].filter(a=>a.getAttribute("href").startsWith("#"));
+const setCur=a=>{ navs.forEach(x=>x.removeAttribute("aria-current")); a.setAttribute("aria-current","true"); };
+navs.forEach(a=>a.addEventListener("click",()=>setCur(a)));
+function syncNav(){ const ids=["top","assignments","myplan","progress","course"]; let cur="top";   // top to bottom in the document
+ ids.forEach(id=>{ const el=$(id); if(el&&id!=="top"&&el.getBoundingClientRect().top<=140) cur=id; });
+ if(innerHeight+scrollY>=document.documentElement.scrollHeight-4) cur="course";
+ const a=navs.find(x=>x.getAttribute("href")==="#"+cur); if(a)setCur(a); }
+
+const ILLU="<svg viewBox=\"0 0 380 330\" role=\"img\" aria-label=\"Illustration: an English video call with colleagues\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs>\n <linearGradient id=\"gScr\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffffff\"/><stop offset=\"1\" stop-color=\"#eef0ff\"/></linearGradient>\n <linearGradient id=\"gLap\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d9dcf5\"/><stop offset=\"1\" stop-color=\"#b9bde6\"/></linearGradient>\n <linearGradient id=\"gA\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd9c7\"/><stop offset=\"1\" stop-color=\"#ffb79a\"/></linearGradient>\n <linearGradient id=\"gB\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d7d2ff\"/><stop offset=\"1\" stop-color=\"#b3a9ff\"/></linearGradient>\n <linearGradient id=\"gC\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c9ecff\"/><stop offset=\"1\" stop-color=\"#9fd6f5\"/></linearGradient>\n <linearGradient id=\"gD\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffe0ef\"/><stop offset=\"1\" stop-color=\"#ffbfdc\"/></linearGradient>\n <filter id=\"fs\" x=\"-20%\" y=\"-20%\" width=\"140%\" height=\"140%\"><feDropShadow dx=\"0\" dy=\"8\" stdDeviation=\"9\" flood-color=\"#5b55b8\" flood-opacity=\".16\"/></filter>\n</defs>\n<ellipse cx=\"190\" cy=\"300\" rx=\"150\" ry=\"14\" fill=\"#7c74d9\" opacity=\".10\"/>\n<g filter=\"url(#fs)\">\n <rect x=\"52\" y=\"48\" width=\"276\" height=\"182\" rx=\"16\" fill=\"url(#gLap)\"/>\n <rect x=\"62\" y=\"58\" width=\"256\" height=\"162\" rx=\"10\" fill=\"url(#gScr)\"/>\n <path d=\"M30 236 h320 l-18 30 H48 z\" fill=\"url(#gLap)\"/><rect x=\"160\" y=\"240\" width=\"60\" height=\"6\" rx=\"3\" fill=\"#a9addc\"/>\n</g>\n<g>\n <rect x=\"72\" y=\"68\" width=\"114\" height=\"66\" rx=\"9\" fill=\"url(#gA)\"/><circle cx=\"129\" cy=\"94\" r=\"13\" fill=\"#fff\" opacity=\".9\"/><rect x=\"108\" y=\"111\" width=\"42\" height=\"15\" rx=\"7.5\" fill=\"#fff\" opacity=\".9\"/>\n <rect x=\"194\" y=\"68\" width=\"114\" height=\"66\" rx=\"9\" fill=\"url(#gB)\"/><circle cx=\"251\" cy=\"94\" r=\"13\" fill=\"#fff\" opacity=\".9\"/><rect x=\"230\" y=\"111\" width=\"42\" height=\"15\" rx=\"7.5\" fill=\"#fff\" opacity=\".9\"/>\n <rect x=\"72\" y=\"142\" width=\"114\" height=\"66\" rx=\"9\" fill=\"url(#gC)\"/><circle cx=\"129\" cy=\"168\" r=\"13\" fill=\"#fff\" opacity=\".9\"/><rect x=\"108\" y=\"185\" width=\"42\" height=\"15\" rx=\"7.5\" fill=\"#fff\" opacity=\".9\"/>\n <rect x=\"194\" y=\"142\" width=\"114\" height=\"66\" rx=\"9\" fill=\"url(#gD)\"/><circle cx=\"251\" cy=\"168\" r=\"13\" fill=\"#fff\" opacity=\".9\"/><rect x=\"230\" y=\"185\" width=\"42\" height=\"15\" rx=\"7.5\" fill=\"#fff\" opacity=\".9\"/>\n <rect x=\"76\" y=\"72\" width=\"30\" height=\"12\" rx=\"6\" fill=\"#fff\" opacity=\".85\"/><text x=\"91\" y=\"81\" font-size=\"8\" font-family=\"Inter,system-ui,sans-serif\" font-weight=\"700\" fill=\"#e0603a\" text-anchor=\"middle\">YOU</text>\n</g>\n<g filter=\"url(#fs)\" font-family=\"Inter,system-ui,sans-serif\">\n <rect x=\"8\" y=\"14\" width=\"150\" height=\"40\" rx=\"14\" fill=\"#fff\"/><path d=\"M40 54 l10 12 l6 -12z\" fill=\"#fff\"/>\n <text x=\"22\" y=\"39\" font-size=\"13\" font-weight=\"600\" fill=\"#1b2235\">Let\u2019s sync on Monday</text>\n <rect x=\"6\" y=\"262\" width=\"136\" height=\"40\" rx=\"14\" fill=\"#14162b\"/><path d=\"M96 262 l8 -12 l6 12z\" fill=\"#14162b\"/>\n <text x=\"22\" y=\"287\" font-size=\"13\" font-weight=\"600\" fill=\"#fff\">Sounds great! \ud83d\udc4d</text>\n</g>\n</svg>";
+function glassHero(){ const el=$("gh"); if(!el)return;
+ const cur=OPEN.find(l=>CAB.current_lesson&&String(CAB.current_lesson).startsWith(l.n))||OPEN[OPEN.length-1];
+ const h=new Date().getHours(), nx=nextLesson(), P=D.plan||{};
+ // lesson days: from the plan, or read from the cabinet text ("Wed, Fri 18:00", "Mon–Thu …")
+ const DS=["sun","mon","tue","wed","thu","fri","sat"]; let days=P.days||null;
+ if(!days&&CAB.schedule){ const t=String(CAB.schedule).toLowerCase(), r=t.match(/\b(mon|tue|wed|thu|fri|sat|sun)[a-z]*\s*[–-]\s*(mon|tue|wed|thu|fri|sat|sun)/);
+  if(r){ days=[]; for(let i=DS.indexOf(r[1]);;i=(i+1)%7){ days.push(i); if(i===DS.indexOf(r[2])||days.length>7)break; } }
+  else { const m=t.match(/\b(mon|tue|wed|thu|fri|sat|sun)/g); if(m) days=[...new Set(m.map(x=>DS.indexOf(x)))]; } }
+ const next=assignList().find(a=>!a.sent);                                    // the one actionable next step
+ const sp=D.progress.speech.slice().sort(byDate).filter(s=>s.wpm), last=sp[sp.length-1];
+ const pts=sp.map(s=>s.wpm), lo=Math.min(...pts,100), hi=Math.max(...pts,150);
+ const line=pts.length>1?pts.map((v,i)=>(i*(116/(pts.length-1))+2)+","+(26-((v-lo)/(hi-lo))*22)).join(" "):"";
+ const rel=d=>{const ms=d-new Date(),d0=new Date();d0.setHours(0,0,0,0);const dd=Math.round((new Date(d).setHours(0,0,0,0)-d0)/864e5);return ms<0?"now":ms<36e5?"in "+Math.max(1,Math.round(ms/6e4))+" min":dd===0?"today":dd===1?"tomorrow":"in "+dd+" days"};
+ // this week: Mon..Sun, lesson days from the plan, today outlined
+ const now=new Date(), mon=new Date(now); mon.setHours(0,0,0,0); mon.setDate(mon.getDate()-((mon.getDay()+6)%7));
+ const wk=[0,1,2,3,4,5,6].map(i=>{const d=new Date(mon);d.setDate(mon.getDate()+i);const isL=(days||[]).includes(d.getDay()),isT=d.toDateString()===now.toDateString();
+  return `<span class="${isL?"on":""} ${isT?"td":""}" title="${isL?"Lesson day":""}">${d.toLocaleDateString("en-GB",{weekday:"short"}).slice(0,2)}<b>${d.getDate()}</b></span>`}).join("");
+ el.innerHTML=`<div><div class="eb">${h<12?"Good morning":h<18?"Good afternoon":"Good evening"}</div><h1>${esc(first)}</h1>
+  ${cur?`<h2>Lesson ${esc(cur.n)} · ${esc(cur.t)}</h2><p>${esc(cur.d)}</p>`:"<p>Your first lesson will appear here.</p>"}
+  ${next?`<div class="ns"><div><small>Your next step${next.due?" · due "+fdate(next.due):""}</small><b>${esc(next.title)}</b></div><a class="btn" href="${esc(next.url)}">Start</a></div>`:""}
+  ${cur?`<div class="bs">${cur.pages.slice(0,next?3:4).map((p,j)=>`<a class="btn ${next||j?"l":""}" href="${path(cur.n,cur.tr,p)}">${NM[p]||p}</a>`).join("")}<a class="btn l" href="#course">All pages</a></div>`:""}
+  ${days||nx||CAB.schedule?`<div class="wk7" aria-label="This week">${days?wk:""}${nx?`<em>Next lesson: <b style="color:var(--ink)">${nx.toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"})} · ${hm(nx)}</b> · ${rel(nx)}</em>`:CAB.schedule?`<em>Lessons: <b style="color:var(--ink)">${esc(CAB.schedule)}</b></em>`:""}</div>`:""}
+  ${CAB.note?`<div class="note">💬 <b>From your teacher:</b> ${esc(CAB.note)}</div>`:""}</div>
+  <div class="gf"><div class="frame">${ILLU}</div>
+   ${CAB.lessons_left!=null&&(CAB.payment||"private")==="private"?`<div class="fb t"><b>${CAB.lessons_left}</b>lessons left</div>`:""}
+   ${last?`<div class="fb b">Speaking pace<b>${last.wpm} wpm${pts.length>1?` <span style="font-size:12px;color:var(--ok)">+${last.wpm-pts[0]}</span>`:""}</b>${line?`<svg viewBox="0 0 120 28" aria-hidden="true"><polyline points="${line}" fill="none" style="stroke:var(--lil)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`:""}</div>`:""}</div>`; }
+const _rG=render; render=function(){ _rG(); glassHero(); };
+if(D.demo){ CAB=D.demo.CAB; SENT=D.demo.SENT; PROG=D.demo.PROG; ASG=D.demo.ASG; LOG=D.demo.LOG||[]; applyScores(D.demo.SC);
+ const n=document.createElement("div"); n.className="warn on"; n.textContent="Design preview with sample data — not a real student, nothing is saved."; $("top").prepend(n); }
+else loadCache(); render();
+window.addEventListener("scroll",syncNav,{passive:true}); syncNav();
+setInterval(greet,60000);
+
+if(D.student.code&&!D.demo){
+ Promise.all([ rpc("get_my_cabinet",{p_code:D.student.code}), rpc("get_my_progress",{p_code:D.student.code}) ])
+ .then(([c,p])=>{
+  CAB=(c&&c[0])||{}; PROG={}; HWD={}; SENT={};
+  (p||[]).forEach(r=>{ const kp=keyOf(r.lesson); if(!kp)return; const n=kp[0];
+   const pg=kp[1]; if(r.submitted)SENT[n+"/"+pg]=1;
+   if(pg==="hw"&&r.submitted)HWD[n]=1;
+   if(pg==="lesson"){
+    PROG[n]=r.submitted?"done":(PROG[n]==="done"?"done":"progress"); }
+   else if(!PROG[n]) PROG[n]="progress"; });
+  saveCache(); $("offline").classList.remove("on"); render();
+ })
+ .catch(()=>{ const w=$("offline"); w.classList.add("on");
+  w.textContent="⚠️ Couldn't reach the server just now, so this page shows what was saved on this device. Your answers are safe — reload in a minute.";
+  if($("hwl").textContent.trim()==="Loading…") $("hwl").innerHTML='<p class="empty">Assignments will appear when the connection is back.</p>'; });
+ // grades are separate: if the scores table is not set up yet, the rest of the page still works
+ rpc("get_my_lessons",{p_code:D.student.code}).then(r=>{ LOG=Array.isArray(r)?r:[]; saveCache(); render(); }).catch(()=>{});
+ rpc("get_my_assignments",{p_code:D.student.code}).then(r=>{ ASG=Array.isArray(r)?r:[]; saveCache(); render(); }).catch(()=>{});
+ rpc("get_my_scores",{p_code:D.student.code}).then(r=>{ if(teacher&&dirty)return; applyScores(r); saveCache(); renderProgress(); renderEditors(); }).catch(()=>{});
+}
 </script></body></html>
