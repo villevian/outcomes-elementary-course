@@ -128,4 +128,4 @@ function flowDlg(){const g=j=>document.querySelector('[data-k="e13_'+j+'"]').val
  $("my13").innerHTML=L.map(([w,t])=>"<p><b>"+w+":</b> "+t+"</p>").join("")+'<button class="say big" id="p13">▶ Listen</button>';$("my13").classList.add("show");$("p13").onclick=e=>{e.stopPropagation();playDlg(L)}}
 
 start();
-</script></body></html>
+</script><!--navdone--><style>nav button.dn{background:#e8f6ec;border-color:#3a9d5d;color:#1e6b3d}nav button.dn:after{content:" \2713";font-size:13px}nav button.on.dn{background:#3a9d5d;color:#fff}</style><script>(function(){const nb=[...document.querySelectorAll("nav button[data-s]")];function upd(){nb.forEach(b=>{const s=document.getElementById(b.dataset.s);if(!s)return;const f=[...s.querySelectorAll("input.g,select.g,textarea.g")].filter(x=>x.dataset.k!=="q");const tot=f.length;const fill=f.filter(x=>String(x.value||"").trim()).length;b.classList.toggle("dn",tot>0&&fill>=tot)})}window.navUpd=upd;document.addEventListener("input",upd);document.addEventListener("change",upd);[600,1500,3500,6000].forEach(t=>setTimeout(upd,t))})();</script></body></html>
