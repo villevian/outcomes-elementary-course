@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>9 Experiences — Speaking games</title>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:"Fira Sans",system-ui,sans-serif;font-weight:300;color:#231f20;background:#fff;font-size:18px;line-height:1.5}
+header{display:flex;align-items:center;border-bottom:3px solid #e07a1f}header .n{background:linear-gradient(120deg,#c25e0c,#f3a35a);color:#fff;font-weight:500;font-size:34px;padding:10px 24px}
+header h1{margin:0 0 0 18px;font-weight:500;font-size:28px;color:#4d4d4f}header .tag{margin-left:auto;margin-right:16px;background:#e07a1f;color:#fff;font-weight:600;font-size:12px;padding:6px 10px;border-radius:4px}
+.wrap{max-width:1000px;margin:0 auto;padding:10px 20px 40px}.top a{color:#c25e0c;text-decoration:none;font-weight:500;font-size:15px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}nav button{border:1.5px solid #e07a1f;background:#fff;color:#c25e0c;border-radius:20px;padding:6px 14px;font:500 15px "Fira Sans",sans-serif;cursor:pointer}nav button.on{background:#e07a1f;color:#fff}
+.sec{display:none}.sec.on{display:block}h2{font-weight:600;color:#c25e0c;margin:10px 0 4px}.ua{color:#77787b;font-size:15px;margin:0 0 12px}
+.big{background:#fff6ec;border:2px solid #f3c79c;border-radius:14px;padding:28px;text-align:center;font-size:30px;font-weight:500;min-height:120px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px}
+.big small{font-size:17px;color:#77787b;font-weight:300}.btn{background:#4d4d4f;color:#fff;border:0;border-radius:6px;padding:10px 20px;font:500 16px "Fira Sans",sans-serif;cursor:pointer;margin:10px 6px 0 0}.btn.l{background:#fff;color:#4d4d4f;border:1.5px solid #c8c9cb}
+.frames{background:#f3f4f5;border-left:5px solid #e07a1f;padding:10px 16px;margin:12px 0;border-radius:0 6px 6px 0;font-size:17px}.frames b{font-weight:600}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}.vc{border:1.5px solid #f0d2b5;border-radius:10px;padding:14px;cursor:pointer;background:#fff;min-height:84px}.vc .uk{display:none;color:#c25e0c;font-size:15px;margin-top:4px}.vc.open .uk{display:block}.vc.hide-en .en{visibility:hidden}.vc.hide-en.open .en{visibility:visible}
+.bingo{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:640px}.bingo div{border:2px solid #f0d2b5;border-radius:10px;padding:14px 8px;text-align:center;cursor:pointer;min-height:90px;display:flex;align-items:center;justify-content:center;font-size:16px}.bingo div.on{background:#d9f2e2;border-color:#3a9d5d}
+.rank{display:grid;gap:6px;max-width:700px}.rank div{display:flex;gap:10px;align-items:center;border:1px solid #eee;border-radius:8px;padding:8px 12px}.rank select{font:inherit;font-size:15px}
+.card{background:#eef0f2;border-left:5px solid #e07a1f;padding:14px 18px;margin:10px 0;border-radius:0 8px 8px 0}
+footer{max-width:1000px;margin:0 auto;padding:0 20px 30px;font-size:12px;color:#77787b}
+</style></head><body>
+<header><div class="n">9</div><h1>Experiences · Speaking games</h1><div class="tag">SPEAK</div></header>
+<div class="wrap"><div class="top"><a href="../../../index.html">← Contents</a> · <a href="lesson.html">Lesson 9</a></div>
+<nav id="nav"></nav>
+
+<section class="sec on" id="voc"><h2>1 · Vocabulary warm-up</h2><p class="ua">🇺🇦 Натисни картку — побачиш переклад. «Hide English»: вчитель каже українською, ти згадуєш англійське слово. Потім — речення про себе.</p>
+<div class="vgrid" id="vgrid"></div><button class="btn l" onclick="toggleHide()">Hide / show English</button><button class="btn l" onclick="shuffleV()">Shuffle</button>
+<div class="frames">Make a sentence about you: <b>I've never …</b> · <b>I've … once / twice.</b> · <b>It depends.</b> · <b>It's very hard / fun / scary.</b></div></section>
+
+<section class="sec" id="ever"><h2>2 · Have you ever …?</h2><p class="ua">🇺🇦 Натисни «Next» — з’явиться питання. Відповідай повністю. Якщо «Yes» — співрозмовник ставить 2 питання в минулому часі.</p>
+<div class="big" id="everq">Press Next ▶</div><button class="btn" onclick="nextQ()">Next ▶</button>
+<div class="frames"><b>Yes, I have.</b> → When was that? · Where did you go? · Who were you with? · Did you like it? · Was it hard?<br><b>No, I haven't.</b> → Would you like to? Why / why not?</div></section>
+
+<section class="sec" id="lie"><h2>3 · Two truths and a lie</h2><p class="ua">🇺🇦 Скажи 3 речення про свій досвід: 2 правдиві, 1 неправда. Вчитель ставить питання й вгадує. Потім мінялися.</p>
+<div class="frames">I've been to … · I've never … · I've … twice. · I've met … · I've worked … · I've eaten …</div>
+<div class="card">Ideas: 🍣 eaten sushi · 🐴 ridden a horse · ✈️ flown alone · 🏃 run a race · 🎤 sung karaoke · 🏥 been in hospital · 🚌 travelled round a country by bus · 🌾 worked on a farm · 📱 lost my phone · ⭐ met a famous person</div>
+<div class="frames">Ask: <b>When was that? Where exactly? Why? What happened?</b> — then: <b>I think number … is a lie!</b></div></section>
+
+<section class="sec" id="bingo"><h2>4 · Experience bingo</h2><p class="ua">🇺🇦 Питай вчителя «Have you ever …?». Якщо «Yes» — постав ще одне питання і натисни клітинку. Збери лінію!</p>
+<div class="bingo" id="bgrid"></div><button class="btn l" onclick="newBingo()">New card</button></section>
+
+<section class="sec" id="bucket"><h2>5 · My bucket list</h2><p class="ua">🇺🇦 3 речі, яких ти ще не робила, але хочеш. Поясни чому.</p>
+<div class="frames"><b>I've never … , but I'd like to …</b> because …<br>e.g. <i>I've never been to Japan, but I'd like to go because I love the food.</i></div>
+<div class="card">✈️ visit … · 🏔️ climb … · 🎻 learn to play … · 🐬 swim with … · 🏃 run a race · 🌍 travel round … by bus · 🍳 cook … for my family · 🎓 study …</div>
+<div class="frames">Teacher asks: <b>Why? When? Who with? How much does it cost? Is it difficult?</b></div></section>
+
+<section class="sec" id="rank"><h2>6 · Rank the experiences</h2><p class="ua">🇺🇦 Від 1 (дуже хочу) до 6 (ніколи!). Поясни свій вибір.</p>
+<div class="rank" id="rgrid"></div>
+<div class="frames"><b>I'd love to … because …</b> · <b>It sounds fun / hard / scary / boring.</b> · <b>It depends on …</b> · <b>I've done it! It was …</b></div></section>
+
+<section class="sec" id="tour"><h2>7 · Role-play: a tourist in your city</h2><p class="ua">🇺🇦 Вчитель — турист у твоєму місті. Ти питаєш про його візит і даєш поради. Потім навпаки.</p>
+<div class="card"><b>You (local):</b> Is this your first time here? · How long have you been here? · Have you been to …? · Have you tried …? · You should go to … · Did you like …?</div>
+<div class="card"><b>Tourist:</b> Yes, it's my first time. · I've been here for 3 days. · Yes, I've been there — it was amazing! · No, not yet. What is it? · Is it far?</div></section>
+
+<section class="sec" id="help"><h2>8 · A time someone helped me</h2><p class="ua">🇺🇦 Коротка історія з 4–5 речень. Вчитель ставить уточнювальні питання.</p>
+<div class="frames"><b>Once, I</b> lost my … / got lost in … / was ill in … · <b>A man / woman / my friend</b> helped me. · <b>He / She</b> showed me … / gave me … / took me to … · <b>It was</b> really kind. · <b>I felt</b> …</div>
+<div class="frames">Teacher asks: <b>Where were you? When was it? What did you do next? Have you ever helped a tourist?</b></div></section>
+</div>
+<footer>Valentyna Hordiienko · Middle Learning Architect</footer>
+<script>
+const NAV=[["voc","1 Words"],["ever","2 Have you ever?"],["lie","3 Two truths"],["bingo","4 Bingo"],["bucket","5 Bucket list"],["rank","6 Rank"],["tour","7 Tourist"],["help","8 Help story"]];
+nav.innerHTML=NAV.map((n,i)=>`<button data-s="${n[0]}"${i?"":' class="on"'}>${n[1]}</button>`).join("");
+nav.onclick=e=>{const b=e.target.closest("button");if(!b)return;document.querySelectorAll("nav button,.sec").forEach(x=>x.classList.remove("on"));b.classList.add("on");document.getElementById(b.dataset.s).classList.add("on")};
+const V=[["a running race","забіг, перегони"],["an experience","досвід, враження"],["It hurts.","Це боляче."],["It depends.","Залежить від обставин."],["fail","провалити, не вдатися"],["do a lot of practice","багато тренуватися"],["travel round a country by bus","подорожувати країною автобусом"],["work on a farm","працювати на фермі"],["Have you ever …?","Ти коли-небудь …?"],["I've never …","Я ніколи не …"],["once / twice","один раз / двічі"],["get help","отримати допомогу"]];
+function drawV(){vgrid.innerHTML=V.map(v=>`<div class="vc${hide?" hide-en":""}" onclick="this.classList.toggle('open')"><div class="en">${v[0]}</div><div class="uk">${v[1]}</div></div>`).join("")}
+let hide=false;function toggleHide(){hide=!hide;drawV()}function shuffleV(){V.sort(()=>Math.random()-.5);drawV()}drawV();
+const Q=["been to another country","run a race","worked on a farm","travelled round a country by bus","eaten sushi","ridden a horse","lost your phone","met a famous person","sung karaoke","cooked for ten people","been in a hospital","flown alone","failed an exam","helped a tourist","slept in a tent","seen snow in May","made a cake","worked at night","been on TV","swum in the sea in winter"];
+let qi=-1;const QS=[...Q].sort(()=>Math.random()-.5);function nextQ(){qi=(qi+1)%QS.length;everq.innerHTML="Have you ever "+QS[qi]+"?<small>"+(qi+1)+" / "+QS.length+"</small>"}
+function newBingo(){const s=[...Q].sort(()=>Math.random()-.5).slice(0,9);bgrid.innerHTML=s.map(x=>`<div onclick="this.classList.toggle('on')">${x}</div>`).join("")}newBingo();
+const R=["running a marathon","working on a farm","travelling round a country by bus","living abroad for a year","learning to drive","doing a parachute jump"];
+rgrid.innerHTML=R.map(r=>`<div><select>${[1,2,3,4,5,6].map(n=>`<option>${n}</option>`).join("")}</select><span>${r}</span></div>`).join("");
+</script></body></html>
